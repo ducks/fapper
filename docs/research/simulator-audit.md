@@ -1,0 +1,18 @@
+# What is being simulated?
+
+Logic simulation feeds a sequence into Counter. UI simulation also rasterizes the exact logical frame. Firmware emulation runs firmware services, or approximates their API with varying fidelity. Hardware emulation models CPU or peripherals. Fapper covers the first two only. It neither runs ARM code on desktop nor models scheduling, switch bounce, panel persistence, storage or radio.
+
+[Source and activity register](evidence.md) links code and instructions for each project. These are implementation observations, with no claim to have executed their demos.
+
+| Candidate and license | Execution and input | Output, tests and fit |
+|---|---|---|
+| embedded-graphics-simulator, MIT OR Apache-2.0 | Cargo host library. SimulatorDisplay stores boxed pixels and implements DrawTarget. Window::update, events and FPS limiting in src/window/mod.rs support an SDL loop. | RGB and grayscale conversion, byte export and headless comparisons are sufficient. No loader or F7 button policy. Reconsider for richer previews. |
+| Flipper FAP Studio, MIT | VS Code commands and ufbtRunner.ts handle builds. simulatorParser.ts, desktopRuntime.ts and stm32Runtime.ts expose distinct paths. The Windows C host_main calls a compiled entry with an input thread reading INPUT lines. The ARM bridge stages firmware resources and FAT16 and sends key types. | Webview frames, parser, regression, workspace and STM32 integration tests. Strong overlap for C developers and firmware inspection. A desktop source shim cannot by itself verify a Rust relocatable. No evidence here that our FAP runs in its ARM path. |
+| nviennot/stm32-emulator, GPLv3 | Rust host executable using Unicorn, register handling, configured peripherals, external devices and framebuffers. | Firmware-targeted experiments require a compatible machine model and image. Stock source and Studio's compatible executable may differ. No drop-in F7 test target established. |
+| DrZlo13/fapulator, no root license found | CMake and Qt. main.cpp starts compiled-in Furi services and app callbacks in threads. hal.cpp maps six controls and guards a scaled bitset display. | Useful host service prototype for manual checks. Static entry list, dated API and unclear reuse terms. No current FAP loader or Rust snapshot suite identified. |
+| Milk-Cool/flippulator, MIT | Make and Node compilation helper build C with replacement libraries. flipper/gui/gui.c polls SDL and constructs input events. | SDL2 and TTF preview. Source compatibility and font differences matter. WASM rule commented in inspected Makefile. Manual comparison only for our purposes. |
+| anna-oake/flipperzero_sim, no root license found | CMake and SDL2 host C API. src/flipper.c rotates button mappings and scales textures for local examples. | Snake and Tetris demonstrate manual interaction. Predates current loader workflow. No binary or SDK conformance testing observed. |
+
+**Decision.** Existing libraries suffice. Keep one small SDL presenter because the device already needs packed bytes, and copying into another display abstraction and pulling in image conversion adds little for PBM. SDL stays host-only. Logical pixels are 128 × 64, black on white in P4 and dark on amber at fixed 6× in the window. SDL uses keydown without repeats. Headless mode never initializes video. The window test runs software rendering with SDL dummy video. A real desktop window's appearance remains unchecked.
+
+Two independent checks matter. Replaying keys verifies policy, while comparing every bit verifies output. A firmware RPC screen converted to PBM can later expose XBM orientation, clipping or bit-order errors invisible to either host test. Mirroring a real screen is a third workflow requiring physical hardware.

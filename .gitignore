@@ -1,0 +1,10 @@
+/target/
+/snapshot.pbm
+/result
+/artifacts/hardware/
+/.agents/
+/.codex/
+/.aws/
+/artifacts/framebuffer/*
+!/artifacts/framebuffer/synthetic-pty/
+!/artifacts/framebuffer/synthetic-one-bit/
