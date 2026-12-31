@@ -11,9 +11,9 @@ An independent Rust UI and testing experiment for Flipper Zero. Unaffiliated wit
 
 ## Hardware validation status
 
-The counter ran on official firmware 1.0.1. Fourteen automated USB cycles matched all 62 expected counter and navigation frames. See [Milestone 2.1](docs/milestones/milestone-2.md) for measurements and the exact commands. Host CI needs no device.
+On official firmware 1.0.1, 14 automated USB cycles matched all 62 expected counter and navigation frames. After updating to 1.5.1, two counter cycles matched all eight expected frames. See [Milestone 2.1](docs/milestones/milestone-2.md) for measurements and the exact commands. Host CI needs no device.
 
-For official 1.0.1 enter the Nix shell, run `make api73` and set `export API73_APP=counter` before hardware commands for the tested firmware. The default API 88.2 artifact has only been checked statically.
+For official 1.0.1 enter the Nix shell, run `make api73` and set `export API73_APP=counter` before hardware commands for the tested firmware. For official 1.5.1, run `unset API73_APP` to use the default API 88.2 counter.
 
 | Command | Purpose |
 |---|---|
