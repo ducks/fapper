@@ -12,7 +12,7 @@
         rust = pkgs.rust-bin.fromRustupToolchainFile ./rust-toolchain.toml;
       in {
         default = pkgs.mkShell {
-          packages = with pkgs; [ rust usbutils acl SDL2 gnumake python3 binutils curl cacert ];
+          packages = with pkgs; [ rust usbutils acl SDL2 gnumake (python3.withPackages (p: [ p.pyserial ])) binutils curl cacert ];
         };
       });
   };

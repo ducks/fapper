@@ -1,0 +1,15 @@
+{
+  "double":"frame mismatch",
+  "stuck":"frame mismatch",
+  "shift":"frame mismatch",
+  "glyph":"frame mismatch",
+  "selection":"frame mismatch",
+  "back":"exit timeout",
+  "early":"unexpected exit",
+  "initial":"frame mismatch",
+  "missing":"missing screen transition",
+  "truncated":"invalid protocol",
+  "invalid":"manifest",
+  "api":"API mismatch",
+  "import":"SDK imports"
+}

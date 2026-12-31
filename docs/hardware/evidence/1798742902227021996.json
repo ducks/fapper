@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "requested": 10,
+  "started": 1798742902.2249212,
+  "retries": [],
+  "revision": "aabc3314597d5594a46c16892aa5741d4f592854",
+  "sha256": "bc8f52abf9dd9e64349bc080efd04920ea89073b72f0544f44049559a9ed6c09",
+  "before": {
+    "Free heap size": "135536",
+    "Total heap size": "190208",
+    "Minimum heap size": "107312",
+    "Maximum heap block": "127296"
+  },
+  "status": "complete",
+  "info": "firmware_api_major=88\nfirmware_api_minor=2\nfirmware_commit=9e810dc3\nfirmware_origin_fork=Official\nfirmware_version=1.5.1\nhardware_target=7\nloader_busy=false\nverified /ext/apps/Fapper/counter-bc8f52abf9dd9e64.fap (24248 bytes)\n",
+  "after": {
+    "Free heap size": "135536",
+    "Total heap size": "190208",
+    "Minimum heap size": "107248",
+    "Maximum heap block": "127056"
+  },
+  "seconds": 11.49264527100604,
+  "run": "1798742903345",
+  "cycles": [
+    {
+      "cycle": "1",
+      "host_cycle_us": "740611",
+      "result": "pass"
+    },
+    {
+      "cycle": "2",
+      "host_cycle_us": "1020277",
+      "result": "pass"
+    },
+    {
+      "cycle": "3",
+      "host_cycle_us": "1007539",
+      "result": "pass"
+    },
+    {
+      "cycle": "4",
+      "host_cycle_us": "1019255",
+      "result": "pass"
+    },
+    {
+      "cycle": "5",
+      "host_cycle_us": "1052874",
+      "result": "pass"
+    },
+    {
+      "cycle": "6",
+      "host_cycle_us": "1014080",
+      "result": "pass"
+    },
+    {
+      "cycle": "7",
+      "host_cycle_us": "1017943",
+      "result": "pass"
+    },
+    {
+      "cycle": "8",
+      "host_cycle_us": "1019485",
+      "result": "pass"
+    },
+    {
+      "cycle": "9",
+      "host_cycle_us": "1021179",
+      "result": "pass"
+    },
+    {
+      "cycle": "10",
+      "host_cycle_us": "1020588",
+      "result": "pass"
+    }
+  ]
+}

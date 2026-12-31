@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "artifact": "../../target/view.fap",
+  "requires": [
+    "launch",
+    "screen",
+    "exit",
+    "input"
+  ],
+  "timeout_ms": 2500,
+  "steps": [
+    "launch",
+    "screen top",
+    "short down",
+    "screen scroll",
+    "short back",
+    "exited"
+  ]
+}

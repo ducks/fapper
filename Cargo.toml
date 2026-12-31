@@ -25,9 +25,13 @@ anyhow = { version = "1", optional = true }
 
 [features]
 device = []
+duck = []
+model = ["navigation","duck"]
+negative = ["navigation","device"]
 navigation = []
 scoped = ["navigation", "dep:flipper-platform", "dep:spin"]
 metrics = ["device"]
+automatic-log = ["metrics"]
 hil = ["dep:flipper-rpc", "dep:anyhow"]
 native-probe = ["device"]
 
@@ -62,3 +66,15 @@ bench = false
 
 [target.'cfg(not(target_os = "none"))'.dev-dependencies]
 serialport = {version = "=4.10.1", default-features = false}
+
+[[bin]]
+name = "model"
+path = "src/bin/model.rs"
+required-features = ["model"]
+
+[[bin]]
+name = "gpd"
+path = "examples/gpd-01/device.rs"
+required-features = ["device","duck"]
+test = false
+bench = false

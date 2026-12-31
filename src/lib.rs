@@ -145,3 +145,7 @@ mod tests {
 
 #[cfg(feature = "navigation")]
 pub mod navigation;
+
+#[cfg(feature = "duck")]
+#[path = "../examples/gpd-01/duck.rs"]
+pub mod duck;

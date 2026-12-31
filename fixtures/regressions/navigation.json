@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "artifact": "../../target/nav.fap",
+  "requires": [
+    "launch",
+    "screen",
+    "exit",
+    "input"
+  ],
+  "timeout_ms": 2500,
+  "steps": [
+    "launch",
+    "screen menu",
+    "key down",
+    "screen focus",
+    "key ok",
+    "screen diag",
+    "key up",
+    "screen menu",
+    "key ok",
+    "screen detail",
+    "key ok",
+    "screen increment",
+    "key back",
+    "screen menu",
+    "key back",
+    "exited"
+  ]
+}

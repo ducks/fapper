@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "name": "Example: ViewHolder",
+  "target": "F7",
+  "api": "88.2",
+  "sdk_sha256": "5c9505984a19be218c19400d43ab9c7056996d003e69809945d9db03e95c04bb",
+  "sdk_revision": "9e810dc399e027e48ce07751df72168abbb19065",
+  "stack": 4096,
+  "version": 1,
+  "imports": [
+    "furi_event_flag_alloc",
+    "furi_event_flag_free",
+    "furi_event_flag_set",
+    "furi_event_flag_wait",
+    "furi_record_close",
+    "furi_record_open",
+    "text_box_alloc",
+    "text_box_free",
+    "text_box_get_view",
+    "text_box_set_text",
+    "view_holder_alloc",
+    "view_holder_attach_to_gui",
+    "view_holder_free",
+    "view_holder_set_back_callback",
+    "view_holder_set_view"
+  ],
+  "size": 1924,
+  "sha256": "01e10558a89b1428574a1c51b9e8b6e8e52f2acb84f0309b0d4a17328b6578a9",
+  "relocations": 18
+}

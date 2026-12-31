@@ -8,3 +8,8 @@
 /artifacts/framebuffer/*
 !/artifacts/framebuffer/synthetic-pty/
 !/artifacts/framebuffer/synthetic-one-bit/
+
+/artifacts/reports/
+/artifacts/endurance/
+/artifacts/mutations/
+__pycache__/

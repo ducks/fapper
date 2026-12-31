@@ -10,8 +10,49 @@ fn save(frame: &Frame, path: &str) -> Result<(), String> {
 
 fn main() -> Result<(), String> {
     let mut state = Counter::default();
+    let mut args = env::args().skip(1).peekable();
+    #[cfg(feature = "duck")]
+    if args.peek().is_some_and(|s| s == "--duck") {
+        args.next();
+        let mut duck = fapper::duck::Duck::default();
+        duck.message(b"1I"); // Simulate an attached host, as in the reference.
+        return simulate(
+            args,
+            |event, frame| {
+                if let Some(key) = event {
+                    duck.press(key);
+                }
+                duck.render(frame);
+                duck.exited()
+            },
+            (Color::RGB(239, 164, 61), Color::RGB(73, 49, 28)),
+        );
+    }
+    let headless = args.peek().is_some_and(|s| s == "--headless");
+    simulate(
+        args,
+        |event, frame| {
+            if let Some(key) = event {
+                state.press(key);
+            }
+            state.render(frame);
+            state.exited()
+        },
+        (Color::RGB(255, 161, 43), Color::RGB(35, 22, 12)),
+    )?;
+    if headless {
+        println!("count={} exited={}", state.count(), state.exited());
+    }
+    Ok(())
+}
+
+fn simulate(
+    mut args: impl Iterator<Item = String>,
+    mut update: impl FnMut(Option<Button>, &mut Frame) -> bool,
+    (paper, ink): (Color, Color),
+) -> Result<(), String> {
     let mut frame = Frame::default();
-    let mut args = env::args().skip(1);
+    let mut exited = update(None, &mut frame);
     if let Some(flag) = args.next() {
         let usage = "usage: sim --headless FILE.pbm [UP|DOWN|LEFT|RIGHT|OK|BACK ...]";
         if flag != "--headless" {
@@ -19,7 +60,7 @@ fn main() -> Result<(), String> {
         }
         let path = args.next().ok_or(usage)?;
         for key in args {
-            state.press(match key.as_str() {
+            let key = match key.as_str() {
                 "UP" => Button::Up,
                 "DOWN" => Button::Down,
                 "LEFT" => Button::Left,
@@ -27,16 +68,14 @@ fn main() -> Result<(), String> {
                 "OK" => Button::Ok,
                 "BACK" => Button::Back,
                 _ => return Err(usage.into()),
-            });
+            };
+            if !exited {
+                exited = update(Some(key), &mut frame);
+            }
         }
-        state.render(&mut frame);
-        println!("count={} exited={}", state.count(), state.exited());
         return save(&frame, &path);
     }
-    interactive(&mut state, &mut frame)
-}
 
-fn interactive(state: &mut Counter, frame: &mut Frame) -> Result<(), String> {
     let sdl = sdl2::init()?;
     let video = sdl.video()?;
     let window = video
@@ -55,11 +94,10 @@ fn interactive(state: &mut Counter, frame: &mut Frame) -> Result<(), String> {
         .map_err(|e| e.to_string())?;
     canvas.set_scale(6., 6.)?;
     let mut events = sdl.event_pump()?;
-    while !state.exited() {
-        state.render(frame);
-        canvas.set_draw_color(Color::RGB(255, 161, 43));
+    while !exited {
+        canvas.set_draw_color(paper);
         canvas.clear();
-        canvas.set_draw_color(Color::RGB(35, 22, 12));
+        canvas.set_draw_color(ink);
         for (i, b) in frame.0.iter().enumerate() {
             for bit in 0..8 {
                 if b & (1 << bit) != 0 {
@@ -80,19 +118,24 @@ fn interactive(state: &mut Counter, frame: &mut Frame) -> Result<(), String> {
                 keycode: Some(key),
                 repeat: false,
                 ..
-            } => state.press(match key {
-                Keycode::Return | Keycode::Space => Button::Ok,
-                Keycode::Escape | Keycode::Backspace => Button::Back,
-                Keycode::Up => Button::Up,
-                Keycode::Down => Button::Down,
-                Keycode::Left => Button::Left,
-                Keycode::Right => Button::Right,
-                Keycode::S => {
-                    save(frame, "snapshot.pbm")?;
-                    continue;
-                }
-                _ => continue,
-            }),
+            } => {
+                exited = update(
+                    Some(match key {
+                        Keycode::Return | Keycode::Space => Button::Ok,
+                        Keycode::Escape | Keycode::Backspace => Button::Back,
+                        Keycode::Up => Button::Up,
+                        Keycode::Down => Button::Down,
+                        Keycode::Left => Button::Left,
+                        Keycode::Right => Button::Right,
+                        Keycode::S => {
+                            save(&frame, "snapshot.pbm")?;
+                            continue;
+                        }
+                        _ => continue,
+                    }),
+                    &mut frame,
+                )
+            }
             _ => {}
         }
     }
@@ -138,7 +181,18 @@ fn window_replay() {
     }
     events.push_event(Event::Quit { timestamp: 0 }).unwrap();
     let mut state = Counter::default();
-    interactive(&mut state, &mut Frame::default()).unwrap();
+    simulate(
+        std::iter::empty(),
+        |event, frame| {
+            if let Some(key) = event {
+                state.press(key);
+            }
+            state.render(frame);
+            state.exited()
+        },
+        (Color::WHITE, Color::BLACK),
+    )
+    .unwrap();
     assert!(state.exited());
     assert_eq!(state.count(), 3);
 }

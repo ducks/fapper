@@ -1,0 +1,21 @@
+firmware_api_major=88
+firmware_api_minor=2
+firmware_commit=9e810dc3
+firmware_origin_fork=Official
+firmware_version=1.5.1
+hardware_target=7
+loader_busy=false
+verified /ext/apps/Fapper/test-141b0fc6822a4340.fap (25860 bytes)
+READY
+ 141b0fc6822a43408215c9677990ba15580a913ac07eb284895399168e003823 idle {'Free heap size': '135488', 'Total heap size': '190208', 'Minimum heap size': '104048', 'Maximum heap block': '132576'}
+running {'Free heap size': '120680', 'Total heap size': '190208', 'Minimum heap size': '104048', 'Maximum heap block': '115608'}
+1846871 [I][Fapper] early=120272 ready=120128 removed=120488 app_stack=2644 gui_stack=756 init_ticks=0 teardown_ticks=0
+1846876 [I][Fapper] draw_ticks=37
+1846878 [I][Fapper] draw_ticks=37
+1846880 [I][Fapper] draw_ticks=37
+1846882 [I][Fapper] draw_ticks=37
+1846884 [I][Fapper] input_ticks=0
+1846886 [I][Fapper] input_ticks=0
+1846888 [I][Fapper] input_ticks=0
+1846890 [I][Fapper] input_ticks=0
+after {'Free heap size': '135016', 'Total heap size': '190208', 'Minimum heap size': '104048', 'Maximum heap block': '131200'}

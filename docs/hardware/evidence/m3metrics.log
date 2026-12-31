@@ -1,0 +1,11 @@
+firmware_api_major=88
+firmware_api_minor=2
+firmware_commit=9e810dc3
+firmware_origin_fork=Official
+firmware_version=1.5.1
+hardware_target=7
+loader_busy=false
+verified /ext/apps/Fapper/test-189adb96fc91ec89.fap (25844 bytes)
+READY
+ 189adb96fc91ec89cba51895b1e395420a35b970dffde9fa255b6ba2fcd3b737 idle {'Free heap size': '135504', 'Total heap size': '190208', 'Minimum heap size': '107168', 'Maximum heap block': '127392'}
+running {'Free heap size': '120744', 'Total heap size': '190208', 'Minimum heap size': '107168', 'Maximum heap block': '115656'}

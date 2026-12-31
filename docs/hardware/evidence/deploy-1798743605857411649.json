@@ -1,0 +1,23 @@
+[
+  {
+    "attempt": 1,
+    "sha256": "bc8f52abf9dd9e64349bc080efd04920ea89073b72f0544f44049559a9ed6c09",
+    "result": "pass",
+    "response": "firmware_api_major=88\nfirmware_api_minor=2\nfirmware_commit=9e810dc3\nfirmware_origin_fork=Official\nfirmware_version=1.5.1\nhardware_target=7\nloader_busy=false\nverified /ext/apps/Fapper/test-bc8f52abf9dd9e64.fap (24248 bytes)\nREADY\n",
+    "duration_us": 850670
+  },
+  {
+    "attempt": 2,
+    "sha256": "bc8f52abf9dd9e64349bc080efd04920ea89073b72f0544f44049559a9ed6c09",
+    "result": "pass",
+    "response": "firmware_api_major=88\nfirmware_api_minor=2\nfirmware_commit=9e810dc3\nfirmware_origin_fork=Official\nfirmware_version=1.5.1\nhardware_target=7\nloader_busy=false\nverified /ext/apps/Fapper/test-bc8f52abf9dd9e64.fap (24248 bytes)\nREADY\n",
+    "duration_us": 708870
+  },
+  {
+    "attempt": 3,
+    "sha256": "bc8f52abf9dd9e64349bc080efd04920ea89073b72f0544f44049559a9ed6c09",
+    "result": "pass",
+    "response": "firmware_api_major=88\nfirmware_api_minor=2\nfirmware_commit=9e810dc3\nfirmware_origin_fork=Official\nfirmware_version=1.5.1\nhardware_target=7\nloader_busy=false\nverified /ext/apps/Fapper/test-bc8f52abf9dd9e64.fap (24248 bytes)\nREADY\n",
+    "duration_us": 702780
+  }
+]

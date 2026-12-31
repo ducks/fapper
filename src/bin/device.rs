@@ -95,6 +95,10 @@ unsafe extern "C" fn input(event: *mut sys::InputEvent, data: *mut c_void) {
         #[cfg(feature = "metrics")]
         let start = sys::furi_get_tick();
         ctx.state.press(button);
+        #[cfg(feature = "negative")]
+        if ctx.state.suppress(button) {
+            return;
+        }
         #[cfg(feature = "metrics")]
         {
             let s = &mut ctx.samples;
@@ -107,7 +111,7 @@ unsafe extern "C" fn input(event: *mut sys::InputEvent, data: *mut c_void) {
     }
 }
 
-fn run(_: Option<&CStr>) -> i32 {
+fn run(_args: Option<&CStr>) -> i32 {
     // Context stays in this stack frame until synchronous removal.
     unsafe {
         #[cfg(feature = "metrics")]
@@ -118,7 +122,10 @@ fn run(_: Option<&CStr>) -> i32 {
             #[cfg(feature = "metrics")]
             samples: Samples::default(),
             owner: sys::furi_thread_get_current_id(),
+            #[cfg(not(feature = "negative"))]
             state: Counter::default(),
+            #[cfg(feature = "negative")]
+            state: Counter::new(_args.map(CStr::to_bytes).unwrap_or_default()),
             #[cfg(not(feature = "native-probe"))]
             frame: Frame::default(),
         };
@@ -135,7 +142,10 @@ fn run(_: Option<&CStr>) -> i32 {
             let flags = sys::furi_thread_flags_wait(
                 REDRAW | EXIT,
                 sys::FuriFlagWaitAny.0,
+                #[cfg(not(feature = "negative"))]
                 sys::FuriWaitForever.0,
+                #[cfg(feature = "negative")]
+                4000,
             );
             if flags & 0x80000000 != 0 {
                 break 1;
@@ -154,6 +164,9 @@ fn run(_: Option<&CStr>) -> i32 {
         {
             drop(gui);
             let teardown = sys::furi_get_tick().wrapping_sub(end);
+            // Allow the same CDC port to switch from CLI input to log capture.
+            #[cfg(feature = "automatic-log")]
+            sys::furi_delay_ms(1200);
             let s = &context.samples;
             sys::furi_log_print_format(sys::FuriLogLevelInfo,c"Fapper".as_ptr(),
                 c"early=%u ready=%u removed=%u app_stack=%u gui_stack=%u init_ticks=%u teardown_ticks=%u".as_ptr(),
@@ -181,5 +194,10 @@ fn run(_: Option<&CStr>) -> i32 {
 
 #[cfg(not(feature = "navigation"))]
 use fapper::Counter;
-#[cfg(feature = "navigation")]
+#[cfg(feature = "negative")]
+#[path = "../../fixtures/regressions/control.rs"]
+mod control;
+#[cfg(feature = "negative")]
+use control::Control as Counter;
+#[cfg(all(feature = "navigation", not(feature = "negative")))]
 use fapper::navigation::Navigation as Counter;

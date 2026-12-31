@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "hardware_target": "F7",
+  "distinct_devices": 1,
+  "base_revision": "aabc3314597d5594a46c16892aa5741d4f592854",
+  "rust": "1.88.0",
+  "profiles": [
+    {
+      "distribution": "Official",
+      "version": "1.0.1",
+      "commit": "fe424061c968c41131448697ea587533402dccae",
+      "api": "73.0",
+      "verified_capabilities": ["readback","launch","screen","input","exit","cli_metrics"],
+      "positive_replays": 14,
+      "exact_frames": 62,
+      "loaded": ["73-counter","73-navigation","73-metrics"],
+      "build_only": ["73-rebuilt-metrics"],
+      "rejected_api": ["88.2"],
+      "evidence": ["../milestones/milestone-2.md"]
+    },
+    {
+      "distribution": "Official",
+      "version": "1.5.1",
+      "commit": "9e810dc399e027e48ce07751df72168abbb19065",
+      "api": "88.2",
+      "verified_capabilities": ["readback","launch","screen","input","short","exit","cli_metrics","app_data_exchange"],
+      "prior_positive_replays": 2,
+      "prior_exact_frames": 8,
+      "m3_positive_replays": 175,
+      "m3_exact_frames": 705,
+      "loaded": ["fapper","nav","duck","view","gui","negative","trial-automatic","automatic","trial-metrics"],
+      "build_only": ["metrics"],
+      "incomplete": ["trial-metrics"],
+      "upstream_revisions": {"gui":"43bad989df686b57e2c0e216a22d51329bd0d906","view":"9e810dc399e027e48ce07751df72168abbb19065"},
+      "evidence": ["../milestones/milestone-2.md","endurance.md","evidence/hardware.json","evidence/physical.json","resource-recovery.md"]
+    }
+  ]
+}

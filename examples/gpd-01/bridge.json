@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "artifact": "../../target/duck.fap",
+  "requires": [
+    "launch",
+    "screen",
+    "exit",
+    "input",
+    "bridge"
+  ],
+  "timeout_ms": 2500,
+  "steps": [
+    "launch bridge",
+    "screen idle",
+    "send 1I",
+    "screen online",
+    "key ok",
+    "screen ask",
+    "event O",
+    "send 1T",
+    "screen wait",
+    "send 1R:Check bounds",
+    "screen reply",
+    "key back",
+    "screen ready",
+    "event B",
+    "key left",
+    "screen history",
+    "event L",
+    "key right",
+    "screen ready",
+    "event R",
+    "send 1D",
+    "screen idle",
+    "send 1I",
+    "screen online",
+    "key back",
+    "exited"
+  ]
+}

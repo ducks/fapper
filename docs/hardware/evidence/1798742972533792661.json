@@ -1,0 +1,526 @@
+{
+  "schema": 1,
+  "requested": 100,
+  "started": 1798742972.531746,
+  "retries": [],
+  "revision": "aabc3314597d5594a46c16892aa5741d4f592854",
+  "sha256": "bc8f52abf9dd9e64349bc080efd04920ea89073b72f0544f44049559a9ed6c09",
+  "before": {
+    "Free heap size": "135456",
+    "Total heap size": "190208",
+    "Minimum heap size": "107168",
+    "Maximum heap block": "125864"
+  },
+  "status": "complete",
+  "info": "firmware_api_major=88\nfirmware_api_minor=2\nfirmware_commit=9e810dc3\nfirmware_origin_fork=Official\nfirmware_version=1.5.1\nhardware_target=7\nloader_busy=false\nverified /ext/apps/Fapper/counter-bc8f52abf9dd9e64.fap (24248 bytes)\n",
+  "after": {
+    "Free heap size": "135496",
+    "Total heap size": "190208",
+    "Minimum heap size": "107168",
+    "Maximum heap block": "127392"
+  },
+  "seconds": 103.4579073030036,
+  "run": "1798742973655",
+  "cycles": [
+    {
+      "cycle": "1",
+      "host_cycle_us": "749685",
+      "result": "pass"
+    },
+    {
+      "cycle": "2",
+      "host_cycle_us": "1028189",
+      "result": "pass"
+    },
+    {
+      "cycle": "3",
+      "host_cycle_us": "1021913",
+      "result": "pass"
+    },
+    {
+      "cycle": "4",
+      "host_cycle_us": "1024946",
+      "result": "pass"
+    },
+    {
+      "cycle": "5",
+      "host_cycle_us": "1018841",
+      "result": "pass"
+    },
+    {
+      "cycle": "6",
+      "host_cycle_us": "1022833",
+      "result": "pass"
+    },
+    {
+      "cycle": "7",
+      "host_cycle_us": "1027064",
+      "result": "pass"
+    },
+    {
+      "cycle": "8",
+      "host_cycle_us": "1021581",
+      "result": "pass"
+    },
+    {
+      "cycle": "9",
+      "host_cycle_us": "1026292",
+      "result": "pass"
+    },
+    {
+      "cycle": "10",
+      "host_cycle_us": "1021485",
+      "result": "pass"
+    },
+    {
+      "cycle": "11",
+      "host_cycle_us": "1016176",
+      "result": "pass"
+    },
+    {
+      "cycle": "12",
+      "host_cycle_us": "1017973",
+      "result": "pass"
+    },
+    {
+      "cycle": "13",
+      "host_cycle_us": "1017665",
+      "result": "pass"
+    },
+    {
+      "cycle": "14",
+      "host_cycle_us": "1024260",
+      "result": "pass"
+    },
+    {
+      "cycle": "15",
+      "host_cycle_us": "1022597",
+      "result": "pass"
+    },
+    {
+      "cycle": "16",
+      "host_cycle_us": "1028362",
+      "result": "pass"
+    },
+    {
+      "cycle": "17",
+      "host_cycle_us": "1023444",
+      "result": "pass"
+    },
+    {
+      "cycle": "18",
+      "host_cycle_us": "1018249",
+      "result": "pass"
+    },
+    {
+      "cycle": "19",
+      "host_cycle_us": "1020995",
+      "result": "pass"
+    },
+    {
+      "cycle": "20",
+      "host_cycle_us": "1020804",
+      "result": "pass"
+    },
+    {
+      "cycle": "21",
+      "host_cycle_us": "1023159",
+      "result": "pass"
+    },
+    {
+      "cycle": "22",
+      "host_cycle_us": "1027410",
+      "result": "pass"
+    },
+    {
+      "cycle": "23",
+      "host_cycle_us": "1088370",
+      "result": "pass"
+    },
+    {
+      "cycle": "24",
+      "host_cycle_us": "1034000",
+      "result": "pass"
+    },
+    {
+      "cycle": "25",
+      "host_cycle_us": "1009909",
+      "result": "pass"
+    },
+    {
+      "cycle": "26",
+      "host_cycle_us": "1034576",
+      "result": "pass"
+    },
+    {
+      "cycle": "27",
+      "host_cycle_us": "1013317",
+      "result": "pass"
+    },
+    {
+      "cycle": "28",
+      "host_cycle_us": "1005647",
+      "result": "pass"
+    },
+    {
+      "cycle": "29",
+      "host_cycle_us": "1010356",
+      "result": "pass"
+    },
+    {
+      "cycle": "30",
+      "host_cycle_us": "1005300",
+      "result": "pass"
+    },
+    {
+      "cycle": "31",
+      "host_cycle_us": "1009209",
+      "result": "pass"
+    },
+    {
+      "cycle": "32",
+      "host_cycle_us": "1010976",
+      "result": "pass"
+    },
+    {
+      "cycle": "33",
+      "host_cycle_us": "1004922",
+      "result": "pass"
+    },
+    {
+      "cycle": "34",
+      "host_cycle_us": "1010379",
+      "result": "pass"
+    },
+    {
+      "cycle": "35",
+      "host_cycle_us": "1008954",
+      "result": "pass"
+    },
+    {
+      "cycle": "36",
+      "host_cycle_us": "1016621",
+      "result": "pass"
+    },
+    {
+      "cycle": "37",
+      "host_cycle_us": "1024982",
+      "result": "pass"
+    },
+    {
+      "cycle": "38",
+      "host_cycle_us": "1012240",
+      "result": "pass"
+    },
+    {
+      "cycle": "39",
+      "host_cycle_us": "1010626",
+      "result": "pass"
+    },
+    {
+      "cycle": "40",
+      "host_cycle_us": "1050344",
+      "result": "pass"
+    },
+    {
+      "cycle": "41",
+      "host_cycle_us": "1018950",
+      "result": "pass"
+    },
+    {
+      "cycle": "42",
+      "host_cycle_us": "1019309",
+      "result": "pass"
+    },
+    {
+      "cycle": "43",
+      "host_cycle_us": "1018613",
+      "result": "pass"
+    },
+    {
+      "cycle": "44",
+      "host_cycle_us": "1054005",
+      "result": "pass"
+    },
+    {
+      "cycle": "45",
+      "host_cycle_us": "1017683",
+      "result": "pass"
+    },
+    {
+      "cycle": "46",
+      "host_cycle_us": "1020832",
+      "result": "pass"
+    },
+    {
+      "cycle": "47",
+      "host_cycle_us": "1020694",
+      "result": "pass"
+    },
+    {
+      "cycle": "48",
+      "host_cycle_us": "1017193",
+      "result": "pass"
+    },
+    {
+      "cycle": "49",
+      "host_cycle_us": "1019983",
+      "result": "pass"
+    },
+    {
+      "cycle": "50",
+      "host_cycle_us": "1021256",
+      "result": "pass"
+    },
+    {
+      "cycle": "51",
+      "host_cycle_us": "1018659",
+      "result": "pass"
+    },
+    {
+      "cycle": "52",
+      "host_cycle_us": "1020261",
+      "result": "pass"
+    },
+    {
+      "cycle": "53",
+      "host_cycle_us": "1019625",
+      "result": "pass"
+    },
+    {
+      "cycle": "54",
+      "host_cycle_us": "1018282",
+      "result": "pass"
+    },
+    {
+      "cycle": "55",
+      "host_cycle_us": "1020773",
+      "result": "pass"
+    },
+    {
+      "cycle": "56",
+      "host_cycle_us": "1021918",
+      "result": "pass"
+    },
+    {
+      "cycle": "57",
+      "host_cycle_us": "1022227",
+      "result": "pass"
+    },
+    {
+      "cycle": "58",
+      "host_cycle_us": "1018458",
+      "result": "pass"
+    },
+    {
+      "cycle": "59",
+      "host_cycle_us": "1018102",
+      "result": "pass"
+    },
+    {
+      "cycle": "60",
+      "host_cycle_us": "1024169",
+      "result": "pass"
+    },
+    {
+      "cycle": "61",
+      "host_cycle_us": "1021692",
+      "result": "pass"
+    },
+    {
+      "cycle": "62",
+      "host_cycle_us": "1022512",
+      "result": "pass"
+    },
+    {
+      "cycle": "63",
+      "host_cycle_us": "1015486",
+      "result": "pass"
+    },
+    {
+      "cycle": "64",
+      "host_cycle_us": "1025736",
+      "result": "pass"
+    },
+    {
+      "cycle": "65",
+      "host_cycle_us": "1028061",
+      "result": "pass"
+    },
+    {
+      "cycle": "66",
+      "host_cycle_us": "1019623",
+      "result": "pass"
+    },
+    {
+      "cycle": "67",
+      "host_cycle_us": "1020982",
+      "result": "pass"
+    },
+    {
+      "cycle": "68",
+      "host_cycle_us": "1021146",
+      "result": "pass"
+    },
+    {
+      "cycle": "69",
+      "host_cycle_us": "1033042",
+      "result": "pass"
+    },
+    {
+      "cycle": "70",
+      "host_cycle_us": "1090898",
+      "result": "pass"
+    },
+    {
+      "cycle": "71",
+      "host_cycle_us": "961661",
+      "result": "pass"
+    },
+    {
+      "cycle": "72",
+      "host_cycle_us": "1017766",
+      "result": "pass"
+    },
+    {
+      "cycle": "73",
+      "host_cycle_us": "1039210",
+      "result": "pass"
+    },
+    {
+      "cycle": "74",
+      "host_cycle_us": "1044729",
+      "result": "pass"
+    },
+    {
+      "cycle": "75",
+      "host_cycle_us": "1016886",
+      "result": "pass"
+    },
+    {
+      "cycle": "76",
+      "host_cycle_us": "1009067",
+      "result": "pass"
+    },
+    {
+      "cycle": "77",
+      "host_cycle_us": "1010272",
+      "result": "pass"
+    },
+    {
+      "cycle": "78",
+      "host_cycle_us": "1008458",
+      "result": "pass"
+    },
+    {
+      "cycle": "79",
+      "host_cycle_us": "1023399",
+      "result": "pass"
+    },
+    {
+      "cycle": "80",
+      "host_cycle_us": "1008871",
+      "result": "pass"
+    },
+    {
+      "cycle": "81",
+      "host_cycle_us": "1005534",
+      "result": "pass"
+    },
+    {
+      "cycle": "82",
+      "host_cycle_us": "1017169",
+      "result": "pass"
+    },
+    {
+      "cycle": "83",
+      "host_cycle_us": "1024597",
+      "result": "pass"
+    },
+    {
+      "cycle": "84",
+      "host_cycle_us": "1017838",
+      "result": "pass"
+    },
+    {
+      "cycle": "85",
+      "host_cycle_us": "1009266",
+      "result": "pass"
+    },
+    {
+      "cycle": "86",
+      "host_cycle_us": "1014712",
+      "result": "pass"
+    },
+    {
+      "cycle": "87",
+      "host_cycle_us": "1023269",
+      "result": "pass"
+    },
+    {
+      "cycle": "88",
+      "host_cycle_us": "1018948",
+      "result": "pass"
+    },
+    {
+      "cycle": "89",
+      "host_cycle_us": "1026077",
+      "result": "pass"
+    },
+    {
+      "cycle": "90",
+      "host_cycle_us": "1017830",
+      "result": "pass"
+    },
+    {
+      "cycle": "91",
+      "host_cycle_us": "1021705",
+      "result": "pass"
+    },
+    {
+      "cycle": "92",
+      "host_cycle_us": "1019819",
+      "result": "pass"
+    },
+    {
+      "cycle": "93",
+      "host_cycle_us": "1051891",
+      "result": "pass"
+    },
+    {
+      "cycle": "94",
+      "host_cycle_us": "1025021",
+      "result": "pass"
+    },
+    {
+      "cycle": "95",
+      "host_cycle_us": "1018908",
+      "result": "pass"
+    },
+    {
+      "cycle": "96",
+      "host_cycle_us": "1024048",
+      "result": "pass"
+    },
+    {
+      "cycle": "97",
+      "host_cycle_us": "1022045",
+      "result": "pass"
+    },
+    {
+      "cycle": "98",
+      "host_cycle_us": "1023046",
+      "result": "pass"
+    },
+    {
+      "cycle": "99",
+      "host_cycle_us": "1020461",
+      "result": "pass"
+    },
+    {
+      "cycle": "100",
+      "host_cycle_us": "1025075",
+      "result": "pass"
+    }
+  ]
+}

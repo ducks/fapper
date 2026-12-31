@@ -1,0 +1,92 @@
+[
+  {
+    "name": "double",
+    "expected": "frame mismatch",
+    "actual": "frame mismatch at readiness deadline",
+    "correct": true,
+    "run": "1798743553868027344",
+    "us": 3726819,
+    "idle": true
+  },
+  {
+    "name": "stuck",
+    "expected": "frame mismatch",
+    "actual": "missing screen transition: unchanged frame mismatch at readiness deadline",
+    "correct": true,
+    "run": "1798743559154707610",
+    "us": 3839710,
+    "idle": true
+  },
+  {
+    "name": "shift",
+    "expected": "frame mismatch",
+    "actual": "frame mismatch at readiness deadline",
+    "correct": true,
+    "run": "1798743564553943106",
+    "us": 3760968,
+    "idle": true
+  },
+  {
+    "name": "glyph",
+    "expected": "frame mismatch",
+    "actual": "frame mismatch at readiness deadline",
+    "correct": true,
+    "run": "1798743569874503275",
+    "us": 3753150,
+    "idle": true
+  },
+  {
+    "name": "selection",
+    "expected": "frame mismatch",
+    "actual": "frame mismatch at readiness deadline",
+    "correct": true,
+    "run": "1798743575186663344",
+    "us": 3752639,
+    "idle": true
+  },
+  {
+    "name": "back",
+    "expected": "exit timeout",
+    "actual": "exit timeout",
+    "correct": true,
+    "run": "1798743580497602938",
+    "us": 4055564,
+    "idle": true
+  },
+  {
+    "name": "early",
+    "expected": "unexpected exit",
+    "actual": "unexpected exit",
+    "correct": true,
+    "run": "1798743586152638849",
+    "us": 1412099,
+    "idle": true
+  },
+  {
+    "name": "initial",
+    "expected": "frame mismatch",
+    "actual": "frame mismatch at readiness deadline",
+    "correct": true,
+    "run": "1798743588107655133",
+    "us": 3678688,
+    "idle": true
+  },
+  {
+    "name": "missing",
+    "expected": "missing screen transition",
+    "actual": "missing screen transition: unchanged frame mismatch at readiness deadline",
+    "correct": true,
+    "run": "1798743593347939578",
+    "us": 3850373,
+    "idle": true
+  },
+  {
+    "name": "truncated",
+    "expected": "ERROR_APP_CMD_ERROR",
+    "actual": "exchange failed: rpc: application: command execution error (ERROR_APP_CMD_ERROR)",
+    "correct": true,
+    "run": "1798743598655409840",
+    "us": 1689520,
+    "idle": true
+  }
+]

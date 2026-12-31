@@ -15,6 +15,8 @@ use std::{
     time::{Duration, Instant},
 };
 
+#[path = "shared/worker.rs"]
+mod worker;
 fn select(mut ports: Vec<PathBuf>, choice: Option<PathBuf>) -> Result<PathBuf> {
     if let Some(path) = choice {
         let path = path.canonicalize()?;
@@ -78,6 +80,9 @@ impl Session {
         loop {
             ensure!(start.elapsed() < Duration::from_secs(12), "RPC deadline");
             let msg = self.rpc.receive_raw()?;
+            if let Some(AppDataExchangeRequest(ref packet)) = msg.content {
+                println!("EVENT {:?}", packet.data);
+            }
             if let Some(GuiScreenFrame(f)) = msg.content {
                 ensure!(
                     f.orientation == 0 && f.data.len() == 1024,
@@ -141,7 +146,11 @@ impl Session {
                     && value("firmware_version") == "1.0.1"
                     && value("firmware_commit") == "fe424061"
             } else {
-                value("firmware_api_major") == "88" && value("firmware_api_minor") == "2"
+                value("firmware_origin_fork") == "Official"
+                    && value("firmware_commit") == "9e810dc3"
+                    && value("firmware_version") == "1.5.1"
+                    && value("firmware_api_major") == "88"
+                    && value("firmware_api_minor") == "2"
             };
         match self
             .call(StorageInfoRequest(storage::InfoRequest {
@@ -185,7 +194,6 @@ impl Session {
         }
     }
     fn install(&mut self, variant: Option<&str>) -> Result<String> {
-        const DIR: &str = "/ext/apps/Fapper";
         let name = variant.unwrap_or("counter");
         let filename = format!("target/api73/{name}.fap");
         let file = if variant.is_some() {
@@ -200,9 +208,19 @@ impl Session {
         } else {
             "target/fapper.fap"
         };
+        self.upload(name, file, None)
+    }
+    fn upload(&mut self, name: &str, file: &str, digest: Option<&str>) -> Result<String> {
+        const DIR: &str = "/ext/apps/Fapper";
         let bytes = fs::read(file)?;
         let sha = std::process::Command::new("sha256sum").arg(file).output()?;
         ensure!(sha.status.success(), "cannot hash package");
+        if let Some(expected) = digest {
+            ensure!(
+                expected.len() == 64 && sha.stdout.starts_with(expected.as_bytes()),
+                "package changed"
+            );
+        }
         let hash = std::str::from_utf8(&sha.stdout)?
             .get(..16)
             .context("invalid hash")?;
@@ -255,6 +273,9 @@ impl Session {
     }
 
     fn launch(&mut self, path: &str) -> Result<()> {
+        self.launch_args(path, "")
+    }
+    fn launch_args(&mut self, path: &str, args: &str) -> Result<()> {
         ensure!(
             !self.busy()?,
             "loader busy, close the foreground app manually"
@@ -262,12 +283,15 @@ impl Session {
         self.frame = None;
         self.call(AppStartRequest(app::StartRequest {
             name: path.into(),
-            args: String::new(),
+            args: args.into(),
         }))?;
         ensure!(self.busy()?, "loader did not remain active");
         Ok(())
     }
     fn press(&mut self, button: Button) -> Result<()> {
+        self.key(button, None)
+    }
+    fn key(&mut self, button: Button, middle: Option<gui::InputType>) -> Result<()> {
         ensure!(self.busy()?, "application exited before input");
         let key = match button {
             Button::Ok => gui::InputKey::Ok,
@@ -278,7 +302,14 @@ impl Session {
             Button::Right => gui::InputKey::Right,
         };
         self.frame = None;
-        for kind in [gui::InputType::Press, gui::InputType::Release] {
+        for kind in [
+            Some(gui::InputType::Press),
+            middle,
+            Some(gui::InputType::Release),
+        ]
+        .into_iter()
+        .flatten()
+        {
             self.call(GuiSendInputEventRequest(gui::SendInputEventRequest {
                 key: key.into(),
                 r#type: kind.into(),
@@ -450,6 +481,27 @@ fn main() -> Result<()> {
         compatible,
         "device must match selected F7 package (default 88.2, API73_APP 73.0 on official 1.0.1)"
     );
+    if op == "latency" {
+        for _ in 0..30 {
+            let start = Instant::now();
+            ensure!(!session.busy()?, "loader occupied");
+            println!("idle_rpc_us={}", start.elapsed().as_micros());
+        }
+        return Ok(());
+    }
+    if op == "health" {
+        let start = Instant::now();
+        while session.busy()? {
+            ensure!(start.elapsed() < Duration::from_secs(6), "still busy");
+            std::thread::sleep(Duration::from_millis(100));
+        }
+        println!("idle");
+        return Ok(());
+    }
+    if op == "worker" {
+        ensure!(variant.is_none(), "worker requires API 88.2");
+        return session.worker();
+    }
     if op == "device-check" {
         return Ok(());
     }

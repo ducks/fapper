@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "artifact": "../../target/gui.fap",
+  "requires": [
+    "launch",
+    "screen",
+    "exit"
+  ],
+  "timeout_ms": 2500,
+  "steps": [
+    "launch",
+    "screen hello",
+    "exited"
+  ]
+}

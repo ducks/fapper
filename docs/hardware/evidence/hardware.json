@@ -1,0 +1,2490 @@
+[
+  {
+    "id": "1798743399986275970",
+    "fixture": "fixtures/third-party/gui.json",
+    "fixture_sha256": "cc21dbd6b2f9e97e9557ece1cb5d0fd4b18796f962d03d46b9bfa35554ffc608",
+    "sha256": "c9de59427754e41ffaca608db1cab92722df8456793c5660400debc4ec224afa",
+    "status": "candidate",
+    "duration_us": 1791452,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 159157
+      },
+      {
+        "index": 1,
+        "step": "screen hello",
+        "status": "pass",
+        "us": 38272
+      },
+      {
+        "index": 2,
+        "step": "exited",
+        "status": "pass",
+        "us": 1015823
+      }
+    ],
+    "events": [],
+    "cleanup": "idle",
+    "mutation": "none"
+  },
+  {
+    "id": "1798743401778326501",
+    "fixture": "fixtures/third-party/view.json",
+    "fixture_sha256": "260b383e9865377743c26cef45869de3d0031491b70e56649f18377f561db613",
+    "sha256": "01e10558a89b1428574a1c51b9e8b6e8e52f2acb84f0309b0d4a17328b6578a9",
+    "status": "candidate",
+    "duration_us": 931360,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 106623
+      },
+      {
+        "index": 1,
+        "step": "screen top",
+        "status": "pass",
+        "us": 29388
+      },
+      {
+        "index": 2,
+        "step": "short down",
+        "status": "pass",
+        "us": 16614
+      },
+      {
+        "index": 3,
+        "step": "screen scroll",
+        "status": "pass",
+        "us": 7539
+      },
+      {
+        "index": 4,
+        "step": "short back",
+        "status": "pass",
+        "us": 13988
+      },
+      {
+        "index": 5,
+        "step": "exited",
+        "status": "pass",
+        "us": 64497
+      }
+    ],
+    "events": [],
+    "cleanup": "idle",
+    "mutation": "none"
+  },
+  {
+    "id": "1798743409758493223",
+    "fixture": "fixtures/third-party/gui.json",
+    "fixture_sha256": "cc21dbd6b2f9e97e9557ece1cb5d0fd4b18796f962d03d46b9bfa35554ffc608",
+    "sha256": "c9de59427754e41ffaca608db1cab92722df8456793c5660400debc4ec224afa",
+    "status": "pass",
+    "duration_us": 1717090,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 159271
+      },
+      {
+        "index": 1,
+        "step": "screen hello",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "3e11205908b43a1195634730da2d20ddd4521f4e95a7729ddda1144f2f2fee0e",
+          "actual": "3e11205908b43a1195634730da2d20ddd4521f4e95a7729ddda1144f2f2fee0e",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 39666
+      },
+      {
+        "index": 2,
+        "step": "exited",
+        "status": "pass",
+        "us": 1014305
+      }
+    ],
+    "events": [],
+    "cleanup": "idle",
+    "mutation": "none"
+  },
+  {
+    "id": "1798743411476365689",
+    "fixture": "fixtures/third-party/view.json",
+    "fixture_sha256": "260b383e9865377743c26cef45869de3d0031491b70e56649f18377f561db613",
+    "sha256": "01e10558a89b1428574a1c51b9e8b6e8e52f2acb84f0309b0d4a17328b6578a9",
+    "status": "pass",
+    "duration_us": 885198,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 106587
+      },
+      {
+        "index": 1,
+        "step": "screen top",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "53aba8a491f15b47ab25144376b33afb67f0aec67bc023589dd52e696b07cb11",
+          "actual": "53aba8a491f15b47ab25144376b33afb67f0aec67bc023589dd52e696b07cb11",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 30628
+      },
+      {
+        "index": 2,
+        "step": "short down",
+        "status": "pass",
+        "us": 16370
+      },
+      {
+        "index": 3,
+        "step": "screen scroll",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "a5e939a2d5312b094820bc142bbeb8114fd534a9ccd2a0ed27110e040bf494e2",
+          "actual": "a5e939a2d5312b094820bc142bbeb8114fd534a9ccd2a0ed27110e040bf494e2",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 11217
+      },
+      {
+        "index": 4,
+        "step": "short back",
+        "status": "pass",
+        "us": 13356
+      },
+      {
+        "index": 5,
+        "step": "exited",
+        "status": "pass",
+        "us": 64495
+      }
+    ],
+    "events": [],
+    "cleanup": "idle",
+    "mutation": "none"
+  },
+  {
+    "id": "1798743412362141268",
+    "fixture": "fixtures/third-party/gui.json",
+    "fixture_sha256": "cc21dbd6b2f9e97e9557ece1cb5d0fd4b18796f962d03d46b9bfa35554ffc608",
+    "sha256": "c9de59427754e41ffaca608db1cab92722df8456793c5660400debc4ec224afa",
+    "status": "pass",
+    "duration_us": 1876489,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 158021
+      },
+      {
+        "index": 1,
+        "step": "screen hello",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "3e11205908b43a1195634730da2d20ddd4521f4e95a7729ddda1144f2f2fee0e",
+          "actual": "3e11205908b43a1195634730da2d20ddd4521f4e95a7729ddda1144f2f2fee0e",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 39287
+      },
+      {
+        "index": 2,
+        "step": "exited",
+        "status": "pass",
+        "us": 1013819
+      }
+    ],
+    "events": [],
+    "cleanup": "idle",
+    "mutation": "none"
+  },
+  {
+    "id": "1798743414240105382",
+    "fixture": "fixtures/third-party/view.json",
+    "fixture_sha256": "260b383e9865377743c26cef45869de3d0031491b70e56649f18377f561db613",
+    "sha256": "01e10558a89b1428574a1c51b9e8b6e8e52f2acb84f0309b0d4a17328b6578a9",
+    "status": "pass",
+    "duration_us": 935995,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 107059
+      },
+      {
+        "index": 1,
+        "step": "screen top",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "53aba8a491f15b47ab25144376b33afb67f0aec67bc023589dd52e696b07cb11",
+          "actual": "53aba8a491f15b47ab25144376b33afb67f0aec67bc023589dd52e696b07cb11",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 41596
+      },
+      {
+        "index": 2,
+        "step": "short down",
+        "status": "pass",
+        "us": 17355
+      },
+      {
+        "index": 3,
+        "step": "screen scroll",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "a5e939a2d5312b094820bc142bbeb8114fd534a9ccd2a0ed27110e040bf494e2",
+          "actual": "a5e939a2d5312b094820bc142bbeb8114fd534a9ccd2a0ed27110e040bf494e2",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 15233
+      },
+      {
+        "index": 4,
+        "step": "short back",
+        "status": "pass",
+        "us": 14313
+      },
+      {
+        "index": 5,
+        "step": "exited",
+        "status": "pass",
+        "us": 64511
+      }
+    ],
+    "events": [],
+    "cleanup": "idle",
+    "mutation": "none"
+  },
+  {
+    "id": "1798743415180617633",
+    "fixture": "fixtures/regressions/navigation.json",
+    "fixture_sha256": "dd1bf46ad9b3f0a8c7f561fe552674506b60157aefa62ec3bfd7817989bb9550",
+    "sha256": "7109cddbbbf3064a4f4b317336aee4be37bdc7af7cd2951ebe172af470d43891",
+    "status": "pass",
+    "duration_us": 2103950,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 405427
+      },
+      {
+        "index": 1,
+        "step": "screen menu",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "e43bb71ea0cc63ff88e16ba125d5dc4f1e4cb699dd55c2b5ffcd2d075e40bd85",
+          "actual": "e43bb71ea0cc63ff88e16ba125d5dc4f1e4cb699dd55c2b5ffcd2d075e40bd85",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 63933
+      },
+      {
+        "index": 2,
+        "step": "key down",
+        "status": "pass",
+        "us": 20535
+      },
+      {
+        "index": 3,
+        "step": "screen focus",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "ef3294f35138c861a4c0a652a6b974a6eb86f7706587341e7956e770b9bb7220",
+          "actual": "ef3294f35138c861a4c0a652a6b974a6eb86f7706587341e7956e770b9bb7220",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 70159
+      },
+      {
+        "index": 4,
+        "step": "key ok",
+        "status": "pass",
+        "us": 12332
+      },
+      {
+        "index": 5,
+        "step": "screen diag",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "a66288051806583a8a0e23549a23f9055638f06eb7108258e32e094140d6632e",
+          "actual": "a66288051806583a8a0e23549a23f9055638f06eb7108258e32e094140d6632e",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 62331
+      },
+      {
+        "index": 6,
+        "step": "key up",
+        "status": "pass",
+        "us": 11687
+      },
+      {
+        "index": 7,
+        "step": "screen menu",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "e43bb71ea0cc63ff88e16ba125d5dc4f1e4cb699dd55c2b5ffcd2d075e40bd85",
+          "actual": "e43bb71ea0cc63ff88e16ba125d5dc4f1e4cb699dd55c2b5ffcd2d075e40bd85",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 57346
+      },
+      {
+        "index": 8,
+        "step": "key ok",
+        "status": "pass",
+        "us": 11653
+      },
+      {
+        "index": 9,
+        "step": "screen detail",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "94207794bae6f5e2ca4ddd8a68056e66f98043fffd705466e0e16f6201441173",
+          "actual": "94207794bae6f5e2ca4ddd8a68056e66f98043fffd705466e0e16f6201441173",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 58039
+      },
+      {
+        "index": 10,
+        "step": "key ok",
+        "status": "pass",
+        "us": 11989
+      },
+      {
+        "index": 11,
+        "step": "screen increment",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "eef1066f44739830a2535d88e78998cd9290b01610a6540b90bbbe70b5368cfa",
+          "actual": "eef1066f44739830a2535d88e78998cd9290b01610a6540b90bbbe70b5368cfa",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 58106
+      },
+      {
+        "index": 12,
+        "step": "key back",
+        "status": "pass",
+        "us": 11856
+      },
+      {
+        "index": 13,
+        "step": "screen menu",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "e43bb71ea0cc63ff88e16ba125d5dc4f1e4cb699dd55c2b5ffcd2d075e40bd85",
+          "actual": "e43bb71ea0cc63ff88e16ba125d5dc4f1e4cb699dd55c2b5ffcd2d075e40bd85",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 58105
+      },
+      {
+        "index": 14,
+        "step": "key back",
+        "status": "pass",
+        "us": 20871
+      },
+      {
+        "index": 15,
+        "step": "exited",
+        "status": "pass",
+        "us": 66115
+      }
+    ],
+    "events": [],
+    "cleanup": "idle",
+    "mutation": "none"
+  },
+  {
+    "id": "1798743417285674871",
+    "fixture": "examples/gpd-01/local.json",
+    "fixture_sha256": "7158644dbaf31b43e5bc2d7ff3ed9890f7358a118f1ba20636bfbebc9917b83a",
+    "sha256": "3a32ebc3fcb08da74c0a7e79d6b332527a265ab5a9c59ad700d9d32fb265103b",
+    "status": "pass",
+    "duration_us": 1955826,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 421745
+      },
+      {
+        "index": 1,
+        "step": "screen idle",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "b70645173a2937e3fc94618cc096f3f8e0ef210a3b5dc4f200931f02713eeed1",
+          "actual": "b70645173a2937e3fc94618cc096f3f8e0ef210a3b5dc4f200931f02713eeed1",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 62355
+      },
+      {
+        "index": 2,
+        "step": "key ok",
+        "status": "pass",
+        "us": 30592
+      },
+      {
+        "index": 3,
+        "step": "screen listening",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "812fe324050a2d69a7b9de180e48e6cb4e0cc82ebc6edbd8a0e4c4a71cc38c4b",
+          "actual": "812fe324050a2d69a7b9de180e48e6cb4e0cc82ebc6edbd8a0e4c4a71cc38c4b",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 62507
+      },
+      {
+        "index": 4,
+        "step": "key ok",
+        "status": "pass",
+        "us": 12537
+      },
+      {
+        "index": 5,
+        "step": "screen thinking",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "1b7f367b20f9928d25185317eab57f8990b5d116a0a502ccc5157dffc25ef693",
+          "actual": "1b7f367b20f9928d25185317eab57f8990b5d116a0a502ccc5157dffc25ef693",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 58077
+      },
+      {
+        "index": 6,
+        "step": "key ok",
+        "status": "pass",
+        "us": 11939
+      },
+      {
+        "index": 7,
+        "step": "screen response",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "4e2120a9ecf2c1af8008fb38bd226b2863bac5fa737b4ea61157cd25825ac112",
+          "actual": "4e2120a9ecf2c1af8008fb38bd226b2863bac5fa737b4ea61157cd25825ac112",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 58007
+      },
+      {
+        "index": 8,
+        "step": "key back",
+        "status": "pass",
+        "us": 11980
+      },
+      {
+        "index": 9,
+        "step": "screen idle",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "b70645173a2937e3fc94618cc096f3f8e0ef210a3b5dc4f200931f02713eeed1",
+          "actual": "b70645173a2937e3fc94618cc096f3f8e0ef210a3b5dc4f200931f02713eeed1",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 57388
+      },
+      {
+        "index": 10,
+        "step": "key back",
+        "status": "pass",
+        "us": 21543
+      },
+      {
+        "index": 11,
+        "step": "exited",
+        "status": "pass",
+        "us": 65139
+      }
+    ],
+    "events": [],
+    "cleanup": "idle",
+    "mutation": "none"
+  },
+  {
+    "id": "1798743419243337361",
+    "fixture": "examples/gpd-01/bridge.json",
+    "fixture_sha256": "86cb3fb172748ebb28bb0e2c7234234c6714ba2d336ab059cea684d0fba2affc",
+    "sha256": "3a32ebc3fcb08da74c0a7e79d6b332527a265ab5a9c59ad700d9d32fb265103b",
+    "status": "pass",
+    "duration_us": 2015178,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch bridge",
+        "status": "pass",
+        "us": 424465
+      },
+      {
+        "index": 1,
+        "step": "screen idle",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "b70645173a2937e3fc94618cc096f3f8e0ef210a3b5dc4f200931f02713eeed1",
+          "actual": "b70645173a2937e3fc94618cc096f3f8e0ef210a3b5dc4f200931f02713eeed1",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 63397
+      },
+      {
+        "index": 2,
+        "step": "send 1I",
+        "status": "pass",
+        "us": 13601
+      },
+      {
+        "index": 3,
+        "step": "screen online",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "9d1ae57adb2a29a3efbe6e8dfdfc85926afeac9c20ba1bf958f0d25b231a7fa4",
+          "actual": "9d1ae57adb2a29a3efbe6e8dfdfc85926afeac9c20ba1bf958f0d25b231a7fa4",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 61592
+      },
+      {
+        "index": 4,
+        "step": "key ok",
+        "status": "pass",
+        "us": 12422
+      },
+      {
+        "index": 5,
+        "step": "screen ask",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "59ec25b6f8b61080d82e98f0736d239889716c8f11d8d8505d90b2973ce99c1f",
+          "actual": "59ec25b6f8b61080d82e98f0736d239889716c8f11d8d8505d90b2973ce99c1f",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 57344
+      },
+      {
+        "index": 6,
+        "step": "event O",
+        "status": "pass",
+        "us": 5604
+      },
+      {
+        "index": 7,
+        "step": "send 1T",
+        "status": "pass",
+        "us": 6062
+      },
+      {
+        "index": 8,
+        "step": "screen wait",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "13235ae480f50699dcbe4783b2a54d63b9baf1f7ee87d41a0048477838769e8d",
+          "actual": "13235ae480f50699dcbe4783b2a54d63b9baf1f7ee87d41a0048477838769e8d",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 57370
+      },
+      {
+        "index": 9,
+        "step": "send 1R:Check bounds",
+        "status": "pass",
+        "us": 5587
+      },
+      {
+        "index": 10,
+        "step": "screen reply",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "52420bfd57715d1d191392abc93969e737b188d0f9124c198ab5ab79d09ea376",
+          "actual": "52420bfd57715d1d191392abc93969e737b188d0f9124c198ab5ab79d09ea376",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 57570
+      },
+      {
+        "index": 11,
+        "step": "key back",
+        "status": "pass",
+        "us": 12453
+      },
+      {
+        "index": 12,
+        "step": "screen ready",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "9d1ae57adb2a29a3efbe6e8dfdfc85926afeac9c20ba1bf958f0d25b231a7fa4",
+          "actual": "9d1ae57adb2a29a3efbe6e8dfdfc85926afeac9c20ba1bf958f0d25b231a7fa4",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 60162
+      },
+      {
+        "index": 13,
+        "step": "event B",
+        "status": "pass",
+        "us": 5772
+      },
+      {
+        "index": 14,
+        "step": "key left",
+        "status": "pass",
+        "us": 12042
+      },
+      {
+        "index": 15,
+        "step": "screen history",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "29ccb290e98392eb774925832963ce438cf370510f25605f9f8d6f2fed04250d",
+          "actual": "29ccb290e98392eb774925832963ce438cf370510f25605f9f8d6f2fed04250d",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 58046
+      },
+      {
+        "index": 16,
+        "step": "event L",
+        "status": "pass",
+        "us": 5953
+      },
+      {
+        "index": 17,
+        "step": "key right",
+        "status": "pass",
+        "us": 11955
+      },
+      {
+        "index": 18,
+        "step": "screen ready",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "9d1ae57adb2a29a3efbe6e8dfdfc85926afeac9c20ba1bf958f0d25b231a7fa4",
+          "actual": "9d1ae57adb2a29a3efbe6e8dfdfc85926afeac9c20ba1bf958f0d25b231a7fa4",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 58218
+      },
+      {
+        "index": 19,
+        "step": "event R",
+        "status": "pass",
+        "us": 5805
+      },
+      {
+        "index": 20,
+        "step": "send 1D",
+        "status": "pass",
+        "us": 6003
+      },
+      {
+        "index": 21,
+        "step": "screen idle",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "b70645173a2937e3fc94618cc096f3f8e0ef210a3b5dc4f200931f02713eeed1",
+          "actual": "b70645173a2937e3fc94618cc096f3f8e0ef210a3b5dc4f200931f02713eeed1",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 58557
+      },
+      {
+        "index": 22,
+        "step": "send 1I",
+        "status": "pass",
+        "us": 5460
+      },
+      {
+        "index": 23,
+        "step": "screen online",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "9d1ae57adb2a29a3efbe6e8dfdfc85926afeac9c20ba1bf958f0d25b231a7fa4",
+          "actual": "9d1ae57adb2a29a3efbe6e8dfdfc85926afeac9c20ba1bf958f0d25b231a7fa4",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 57385
+      },
+      {
+        "index": 24,
+        "step": "key back",
+        "status": "pass",
+        "us": 20608
+      },
+      {
+        "index": 25,
+        "step": "exited",
+        "status": "pass",
+        "us": 66114
+      }
+    ],
+    "events": [
+      "O",
+      "B",
+      "L",
+      "R"
+    ],
+    "cleanup": "idle",
+    "mutation": "none"
+  },
+  {
+    "id": "1798743498030369280",
+    "fixture": "fixtures/regressions/counter.json",
+    "fixture_sha256": "8c4f4e3cc1ad6965824465f730d3ba0b594a922f872a1194b405168372c78884",
+    "sha256": "8fce5a1a1d958c243cbcf8bbdabb1758c4d62f85b68027911379774a123b73d0",
+    "status": "fail",
+    "duration_us": 4184845,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 439139
+      },
+      {
+        "index": 1,
+        "step": "screen zero",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "actual": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 62707
+      },
+      {
+        "index": 2,
+        "step": "key ok",
+        "status": "pass",
+        "us": 22300
+      },
+      {
+        "index": 3,
+        "step": "screen one",
+        "status": "fail",
+        "comparison": {
+          "changed": 14,
+          "bbox": [
+            45,
+            33,
+            49,
+            38
+          ],
+          "expected": "55f282b40bd6a52345146750bfbe54ca1ea45cbb85ddd89483565ac0b2792811",
+          "actual": "0f45740f5a47689eb2c1f67f94cd0b5dcaa5a1a18efe68907e701f7357efcbc8",
+          "difference": "9b3ed63cca3500d4b85b478dc06e9ff1965628a1cb3f2965f70fc5dbca4f48de"
+        },
+        "us": 2504956
+      }
+    ],
+    "events": [],
+    "cleanup": "unconfirmed",
+    "mutation": "double"
+  },
+  {
+    "id": "1798743503781189330",
+    "fixture": "fixtures/regressions/counter.json",
+    "fixture_sha256": "8c4f4e3cc1ad6965824465f730d3ba0b594a922f872a1194b405168372c78884",
+    "sha256": "8fce5a1a1d958c243cbcf8bbdabb1758c4d62f85b68027911379774a123b73d0",
+    "status": "fail",
+    "duration_us": 3900250,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 452151
+      },
+      {
+        "index": 1,
+        "step": "screen zero",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "actual": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 61744
+      },
+      {
+        "index": 2,
+        "step": "key ok",
+        "status": "pass",
+        "us": 20252
+      },
+      {
+        "index": 3,
+        "step": "screen one",
+        "status": "fail",
+        "comparison": {
+          "changed": 17,
+          "bbox": [
+            45,
+            34,
+            49,
+            39
+          ],
+          "expected": "55f282b40bd6a52345146750bfbe54ca1ea45cbb85ddd89483565ac0b2792811",
+          "actual": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "difference": "8a97c8e2c8d46c95ed358982b63960e093d88cfd850ef33003b2e4ba4e69560e"
+        },
+        "us": 2512279
+      }
+    ],
+    "events": [],
+    "cleanup": "unconfirmed",
+    "mutation": "stuck"
+  },
+  {
+    "id": "1798743509242937722",
+    "fixture": "fixtures/regressions/counter.json",
+    "fixture_sha256": "8c4f4e3cc1ad6965824465f730d3ba0b594a922f872a1194b405168372c78884",
+    "sha256": "8fce5a1a1d958c243cbcf8bbdabb1758c4d62f85b68027911379774a123b73d0",
+    "status": "fail",
+    "duration_us": 3794659,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 437094
+      },
+      {
+        "index": 1,
+        "step": "screen zero",
+        "status": "fail",
+        "comparison": {
+          "changed": 112,
+          "bbox": [
+            3,
+            2,
+            38,
+            8
+          ],
+          "expected": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "actual": "506b27641b6a89649afe3f3c5cadbfc789e8add6ebdee86c47c02350cc607367",
+          "difference": "c3968e5f3dd84cf02682c4fbb04522856934e79fd3b0d04ec5e029cd491d0b7c"
+        },
+        "us": 2518043
+      }
+    ],
+    "events": [],
+    "cleanup": "unconfirmed",
+    "mutation": "shift"
+  },
+  {
+    "id": "1798743514597590674",
+    "fixture": "fixtures/regressions/counter.json",
+    "fixture_sha256": "8c4f4e3cc1ad6965824465f730d3ba0b594a922f872a1194b405168372c78884",
+    "sha256": "8fce5a1a1d958c243cbcf8bbdabb1758c4d62f85b68027911379774a123b73d0",
+    "status": "fail",
+    "duration_us": 3855308,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 452176
+      },
+      {
+        "index": 1,
+        "step": "screen zero",
+        "status": "fail",
+        "comparison": {
+          "changed": 18,
+          "bbox": [
+            3,
+            2,
+            7,
+            8
+          ],
+          "expected": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "actual": "b418fc112955591ee78df6e353a297f2eb29b3f70d22da869aaa657cbe1e70b4",
+          "difference": "d194e6b396b5b4f6f2575829bd96b8f0231b7ac0e76be49f555ffe4d475c7747"
+        },
+        "us": 2501943
+      }
+    ],
+    "events": [],
+    "cleanup": "unconfirmed",
+    "mutation": "glyph"
+  },
+  {
+    "id": "1798743520022007239",
+    "fixture": "fixtures/regressions/navigation.json",
+    "fixture_sha256": "dd1bf46ad9b3f0a8c7f561fe552674506b60157aefa62ec3bfd7817989bb9550",
+    "sha256": "8fce5a1a1d958c243cbcf8bbdabb1758c4d62f85b68027911379774a123b73d0",
+    "status": "fail",
+    "duration_us": 3754545,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 452479
+      },
+      {
+        "index": 1,
+        "step": "screen menu",
+        "status": "fail",
+        "comparison": {
+          "changed": 14,
+          "bbox": [
+            4,
+            18,
+            7,
+            37
+          ],
+          "expected": "e43bb71ea0cc63ff88e16ba125d5dc4f1e4cb699dd55c2b5ffcd2d075e40bd85",
+          "actual": "ef3294f35138c861a4c0a652a6b974a6eb86f7706587341e7956e770b9bb7220",
+          "difference": "5f3bba84fc5e7a9933efaf8badce4d93525ab2b46e817d5067ca9d4dcdf499b0"
+        },
+        "us": 2519619
+      }
+    ],
+    "events": [],
+    "cleanup": "unconfirmed",
+    "mutation": "selection"
+  },
+  {
+    "id": "1798743525356311450",
+    "fixture": "fixtures/regressions/counter.json",
+    "fixture_sha256": "8c4f4e3cc1ad6965824465f730d3ba0b594a922f872a1194b405168372c78884",
+    "sha256": "8fce5a1a1d958c243cbcf8bbdabb1758c4d62f85b68027911379774a123b73d0",
+    "status": "fail",
+    "duration_us": 4002532,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 439097
+      },
+      {
+        "index": 1,
+        "step": "screen zero",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "actual": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 62410
+      },
+      {
+        "index": 2,
+        "step": "key ok",
+        "status": "pass",
+        "us": 20639
+      },
+      {
+        "index": 3,
+        "step": "screen one",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "55f282b40bd6a52345146750bfbe54ca1ea45cbb85ddd89483565ac0b2792811",
+          "actual": "55f282b40bd6a52345146750bfbe54ca1ea45cbb85ddd89483565ac0b2792811",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 59389
+      },
+      {
+        "index": 4,
+        "step": "key ok",
+        "status": "pass",
+        "us": 11609
+      },
+      {
+        "index": 5,
+        "step": "screen two",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "0f45740f5a47689eb2c1f67f94cd0b5dcaa5a1a18efe68907e701f7357efcbc8",
+          "actual": "0f45740f5a47689eb2c1f67f94cd0b5dcaa5a1a18efe68907e701f7357efcbc8",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 59924
+      },
+      {
+        "index": 6,
+        "step": "key ok",
+        "status": "pass",
+        "us": 12061
+      },
+      {
+        "index": 7,
+        "step": "screen three",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "7c7e912161f1a52005c1fa30491cc55d5719446826e6689b2a1f167e87d739af",
+          "actual": "7c7e912161f1a52005c1fa30491cc55d5719446826e6689b2a1f167e87d739af",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 57366
+      },
+      {
+        "index": 8,
+        "step": "key back",
+        "status": "pass",
+        "us": 11604
+      },
+      {
+        "index": 9,
+        "step": "exited",
+        "status": "fail",
+        "us": 2516942
+      }
+    ],
+    "events": [],
+    "cleanup": "unconfirmed",
+    "mutation": "back"
+  },
+  {
+    "id": "1798743530952045879",
+    "fixture": "fixtures/regressions/counter.json",
+    "fixture_sha256": "8c4f4e3cc1ad6965824465f730d3ba0b594a922f872a1194b405168372c78884",
+    "sha256": "8fce5a1a1d958c243cbcf8bbdabb1758c4d62f85b68027911379774a123b73d0",
+    "status": "fail",
+    "duration_us": 1395591,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 451613
+      },
+      {
+        "index": 1,
+        "step": "screen zero",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "actual": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 62317
+      },
+      {
+        "index": 2,
+        "step": "key ok",
+        "status": "pass",
+        "us": 20634
+      },
+      {
+        "index": 3,
+        "step": "screen one",
+        "status": "fail",
+        "us": 84841
+      }
+    ],
+    "events": [],
+    "cleanup": "unconfirmed",
+    "mutation": "early"
+  },
+  {
+    "id": "1798743532914272896",
+    "fixture": "fixtures/regressions/counter.json",
+    "fixture_sha256": "8c4f4e3cc1ad6965824465f730d3ba0b594a922f872a1194b405168372c78884",
+    "sha256": "8fce5a1a1d958c243cbcf8bbdabb1758c4d62f85b68027911379774a123b73d0",
+    "status": "fail",
+    "duration_us": 3662108,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 451212
+      },
+      {
+        "index": 1,
+        "step": "screen zero",
+        "status": "fail",
+        "comparison": {
+          "changed": 17,
+          "bbox": [
+            45,
+            34,
+            49,
+            39
+          ],
+          "expected": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "actual": "55f282b40bd6a52345146750bfbe54ca1ea45cbb85ddd89483565ac0b2792811",
+          "difference": "8a97c8e2c8d46c95ed358982b63960e093d88cfd850ef33003b2e4ba4e69560e"
+        },
+        "us": 2508547
+      }
+    ],
+    "events": [],
+    "cleanup": "unconfirmed",
+    "mutation": "initial"
+  },
+  {
+    "id": "1798743538145813018",
+    "fixture": "fixtures/regressions/counter.json",
+    "fixture_sha256": "8c4f4e3cc1ad6965824465f730d3ba0b594a922f872a1194b405168372c78884",
+    "sha256": "8fce5a1a1d958c243cbcf8bbdabb1758c4d62f85b68027911379774a123b73d0",
+    "status": "fail",
+    "duration_us": 3808189,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 439088
+      },
+      {
+        "index": 1,
+        "step": "screen zero",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "actual": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 62433
+      },
+      {
+        "index": 2,
+        "step": "key ok",
+        "status": "pass",
+        "us": 20539
+      },
+      {
+        "index": 3,
+        "step": "screen one",
+        "status": "fail",
+        "comparison": {
+          "changed": 17,
+          "bbox": [
+            45,
+            34,
+            49,
+            39
+          ],
+          "expected": "55f282b40bd6a52345146750bfbe54ca1ea45cbb85ddd89483565ac0b2792811",
+          "actual": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "difference": "8a97c8e2c8d46c95ed358982b63960e093d88cfd850ef33003b2e4ba4e69560e"
+        },
+        "us": 2506301
+      }
+    ],
+    "events": [],
+    "cleanup": "unconfirmed",
+    "mutation": "missing"
+  },
+  {
+    "id": "1798743553868027344",
+    "fixture": "fixtures/regressions/counter.json",
+    "fixture_sha256": "8c4f4e3cc1ad6965824465f730d3ba0b594a922f872a1194b405168372c78884",
+    "sha256": "8fce5a1a1d958c243cbcf8bbdabb1758c4d62f85b68027911379774a123b73d0",
+    "status": "fail",
+    "duration_us": 3726819,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 452127
+      },
+      {
+        "index": 1,
+        "step": "screen zero",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "actual": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 63517
+      },
+      {
+        "index": 2,
+        "step": "key ok",
+        "status": "pass",
+        "us": 20408
+      },
+      {
+        "index": 3,
+        "step": "screen one",
+        "status": "fail",
+        "comparison": {
+          "changed": 14,
+          "bbox": [
+            45,
+            33,
+            49,
+            38
+          ],
+          "expected": "55f282b40bd6a52345146750bfbe54ca1ea45cbb85ddd89483565ac0b2792811",
+          "actual": "0f45740f5a47689eb2c1f67f94cd0b5dcaa5a1a18efe68907e701f7357efcbc8",
+          "difference": "9b3ed63cca3500d4b85b478dc06e9ff1965628a1cb3f2965f70fc5dbca4f48de"
+        },
+        "us": 2521323
+      }
+    ],
+    "events": [],
+    "cleanup": "unconfirmed",
+    "mutation": "double"
+  },
+  {
+    "id": "1798743559154707610",
+    "fixture": "fixtures/regressions/counter.json",
+    "fixture_sha256": "8c4f4e3cc1ad6965824465f730d3ba0b594a922f872a1194b405168372c78884",
+    "sha256": "8fce5a1a1d958c243cbcf8bbdabb1758c4d62f85b68027911379774a123b73d0",
+    "status": "fail",
+    "duration_us": 3839710,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 439285
+      },
+      {
+        "index": 1,
+        "step": "screen zero",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "actual": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 62464
+      },
+      {
+        "index": 2,
+        "step": "key ok",
+        "status": "pass",
+        "us": 20511
+      },
+      {
+        "index": 3,
+        "step": "screen one",
+        "status": "fail",
+        "comparison": {
+          "changed": 17,
+          "bbox": [
+            45,
+            34,
+            49,
+            39
+          ],
+          "expected": "55f282b40bd6a52345146750bfbe54ca1ea45cbb85ddd89483565ac0b2792811",
+          "actual": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "difference": "8a97c8e2c8d46c95ed358982b63960e093d88cfd850ef33003b2e4ba4e69560e"
+        },
+        "us": 2509962
+      }
+    ],
+    "events": [],
+    "cleanup": "unconfirmed",
+    "mutation": "stuck"
+  },
+  {
+    "id": "1798743564553943106",
+    "fixture": "fixtures/regressions/counter.json",
+    "fixture_sha256": "8c4f4e3cc1ad6965824465f730d3ba0b594a922f872a1194b405168372c78884",
+    "sha256": "8fce5a1a1d958c243cbcf8bbdabb1758c4d62f85b68027911379774a123b73d0",
+    "status": "fail",
+    "duration_us": 3760968,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 438391
+      },
+      {
+        "index": 1,
+        "step": "screen zero",
+        "status": "fail",
+        "comparison": {
+          "changed": 112,
+          "bbox": [
+            3,
+            2,
+            38,
+            8
+          ],
+          "expected": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "actual": "506b27641b6a89649afe3f3c5cadbfc789e8add6ebdee86c47c02350cc607367",
+          "difference": "c3968e5f3dd84cf02682c4fbb04522856934e79fd3b0d04ec5e029cd491d0b7c"
+        },
+        "us": 2516476
+      }
+    ],
+    "events": [],
+    "cleanup": "unconfirmed",
+    "mutation": "shift"
+  },
+  {
+    "id": "1798743569874503275",
+    "fixture": "fixtures/regressions/counter.json",
+    "fixture_sha256": "8c4f4e3cc1ad6965824465f730d3ba0b594a922f872a1194b405168372c78884",
+    "sha256": "8fce5a1a1d958c243cbcf8bbdabb1758c4d62f85b68027911379774a123b73d0",
+    "status": "fail",
+    "duration_us": 3753150,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 452298
+      },
+      {
+        "index": 1,
+        "step": "screen zero",
+        "status": "fail",
+        "comparison": {
+          "changed": 18,
+          "bbox": [
+            3,
+            2,
+            7,
+            8
+          ],
+          "expected": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "actual": "b418fc112955591ee78df6e353a297f2eb29b3f70d22da869aaa657cbe1e70b4",
+          "difference": "d194e6b396b5b4f6f2575829bd96b8f0231b7ac0e76be49f555ffe4d475c7747"
+        },
+        "us": 2504347
+      }
+    ],
+    "events": [],
+    "cleanup": "unconfirmed",
+    "mutation": "glyph"
+  },
+  {
+    "id": "1798743575186663344",
+    "fixture": "fixtures/regressions/navigation.json",
+    "fixture_sha256": "dd1bf46ad9b3f0a8c7f561fe552674506b60157aefa62ec3bfd7817989bb9550",
+    "sha256": "8fce5a1a1d958c243cbcf8bbdabb1758c4d62f85b68027911379774a123b73d0",
+    "status": "fail",
+    "duration_us": 3752639,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 437648
+      },
+      {
+        "index": 1,
+        "step": "screen menu",
+        "status": "fail",
+        "comparison": {
+          "changed": 14,
+          "bbox": [
+            4,
+            18,
+            7,
+            37
+          ],
+          "expected": "e43bb71ea0cc63ff88e16ba125d5dc4f1e4cb699dd55c2b5ffcd2d075e40bd85",
+          "actual": "ef3294f35138c861a4c0a652a6b974a6eb86f7706587341e7956e770b9bb7220",
+          "difference": "5f3bba84fc5e7a9933efaf8badce4d93525ab2b46e817d5067ca9d4dcdf499b0"
+        },
+        "us": 2514975
+      }
+    ],
+    "events": [],
+    "cleanup": "unconfirmed",
+    "mutation": "selection"
+  },
+  {
+    "id": "1798743580497602938",
+    "fixture": "fixtures/regressions/counter.json",
+    "fixture_sha256": "8c4f4e3cc1ad6965824465f730d3ba0b594a922f872a1194b405168372c78884",
+    "sha256": "8fce5a1a1d958c243cbcf8bbdabb1758c4d62f85b68027911379774a123b73d0",
+    "status": "fail",
+    "duration_us": 4055564,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 439579
+      },
+      {
+        "index": 1,
+        "step": "screen zero",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "actual": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 63317
+      },
+      {
+        "index": 2,
+        "step": "key ok",
+        "status": "pass",
+        "us": 20679
+      },
+      {
+        "index": 3,
+        "step": "screen one",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "55f282b40bd6a52345146750bfbe54ca1ea45cbb85ddd89483565ac0b2792811",
+          "actual": "55f282b40bd6a52345146750bfbe54ca1ea45cbb85ddd89483565ac0b2792811",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 79426
+      },
+      {
+        "index": 4,
+        "step": "key ok",
+        "status": "pass",
+        "us": 12593
+      },
+      {
+        "index": 5,
+        "step": "screen two",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "0f45740f5a47689eb2c1f67f94cd0b5dcaa5a1a18efe68907e701f7357efcbc8",
+          "actual": "0f45740f5a47689eb2c1f67f94cd0b5dcaa5a1a18efe68907e701f7357efcbc8",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 58177
+      },
+      {
+        "index": 6,
+        "step": "key ok",
+        "status": "pass",
+        "us": 11774
+      },
+      {
+        "index": 7,
+        "step": "screen three",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "7c7e912161f1a52005c1fa30491cc55d5719446826e6689b2a1f167e87d739af",
+          "actual": "7c7e912161f1a52005c1fa30491cc55d5719446826e6689b2a1f167e87d739af",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 59093
+      },
+      {
+        "index": 8,
+        "step": "key back",
+        "status": "pass",
+        "us": 11858
+      },
+      {
+        "index": 9,
+        "step": "exited",
+        "status": "fail",
+        "us": 2509996
+      }
+    ],
+    "events": [],
+    "cleanup": "unconfirmed",
+    "mutation": "back"
+  },
+  {
+    "id": "1798743586152638849",
+    "fixture": "fixtures/regressions/counter.json",
+    "fixture_sha256": "8c4f4e3cc1ad6965824465f730d3ba0b594a922f872a1194b405168372c78884",
+    "sha256": "8fce5a1a1d958c243cbcf8bbdabb1758c4d62f85b68027911379774a123b73d0",
+    "status": "fail",
+    "duration_us": 1412099,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 439580
+      },
+      {
+        "index": 1,
+        "step": "screen zero",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "actual": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 64417
+      },
+      {
+        "index": 2,
+        "step": "key ok",
+        "status": "pass",
+        "us": 21291
+      },
+      {
+        "index": 3,
+        "step": "screen one",
+        "status": "fail",
+        "us": 90756
+      }
+    ],
+    "events": [],
+    "cleanup": "unconfirmed",
+    "mutation": "early"
+  },
+  {
+    "id": "1798743588107655133",
+    "fixture": "fixtures/regressions/counter.json",
+    "fixture_sha256": "8c4f4e3cc1ad6965824465f730d3ba0b594a922f872a1194b405168372c78884",
+    "sha256": "8fce5a1a1d958c243cbcf8bbdabb1758c4d62f85b68027911379774a123b73d0",
+    "status": "fail",
+    "duration_us": 3678688,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 448370
+      },
+      {
+        "index": 1,
+        "step": "screen zero",
+        "status": "fail",
+        "comparison": {
+          "changed": 17,
+          "bbox": [
+            45,
+            34,
+            49,
+            39
+          ],
+          "expected": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "actual": "55f282b40bd6a52345146750bfbe54ca1ea45cbb85ddd89483565ac0b2792811",
+          "difference": "8a97c8e2c8d46c95ed358982b63960e093d88cfd850ef33003b2e4ba4e69560e"
+        },
+        "us": 2513323
+      }
+    ],
+    "events": [],
+    "cleanup": "unconfirmed",
+    "mutation": "initial"
+  },
+  {
+    "id": "1798743593347939578",
+    "fixture": "fixtures/regressions/counter.json",
+    "fixture_sha256": "8c4f4e3cc1ad6965824465f730d3ba0b594a922f872a1194b405168372c78884",
+    "sha256": "8fce5a1a1d958c243cbcf8bbdabb1758c4d62f85b68027911379774a123b73d0",
+    "status": "fail",
+    "duration_us": 3850373,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 439369
+      },
+      {
+        "index": 1,
+        "step": "screen zero",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "actual": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 62483
+      },
+      {
+        "index": 2,
+        "step": "key ok",
+        "status": "pass",
+        "us": 20502
+      },
+      {
+        "index": 3,
+        "step": "screen one",
+        "status": "fail",
+        "comparison": {
+          "changed": 17,
+          "bbox": [
+            45,
+            34,
+            49,
+            39
+          ],
+          "expected": "55f282b40bd6a52345146750bfbe54ca1ea45cbb85ddd89483565ac0b2792811",
+          "actual": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "difference": "8a97c8e2c8d46c95ed358982b63960e093d88cfd850ef33003b2e4ba4e69560e"
+        },
+        "us": 2511322
+      }
+    ],
+    "events": [],
+    "cleanup": "unconfirmed",
+    "mutation": "missing"
+  },
+  {
+    "id": "1798743598655409840",
+    "fixture": "examples/gpd-01/bridge.json",
+    "fixture_sha256": "86cb3fb172748ebb28bb0e2c7234234c6714ba2d336ab059cea684d0fba2affc",
+    "sha256": "3a32ebc3fcb08da74c0a7e79d6b332527a265ab5a9c59ad700d9d32fb265103b",
+    "status": "fail",
+    "duration_us": 1689520,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch bridge",
+        "status": "pass",
+        "us": 438662
+      },
+      {
+        "index": 1,
+        "step": "screen idle",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "b70645173a2937e3fc94618cc096f3f8e0ef210a3b5dc4f200931f02713eeed1",
+          "actual": "b70645173a2937e3fc94618cc096f3f8e0ef210a3b5dc4f200931f02713eeed1",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 441775
+      },
+      {
+        "index": 2,
+        "step": "send 1I",
+        "status": "fail",
+        "us": 4183
+      }
+    ],
+    "events": [],
+    "cleanup": "unconfirmed",
+    "mutation": "truncated"
+  },
+  {
+    "id": "1798743703526793722",
+    "fixture": "fixtures/regressions/counter.json",
+    "fixture_sha256": "8c4f4e3cc1ad6965824465f730d3ba0b594a922f872a1194b405168372c78884",
+    "sha256": "bc8f52abf9dd9e64349bc080efd04920ea89073b72f0544f44049559a9ed6c09",
+    "status": "pass",
+    "duration_us": 1488127,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 389621
+      },
+      {
+        "index": 1,
+        "step": "screen zero",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "actual": "9cbec562a4c78ae91488204145add2fa0ca7dc2abb5bdfc7504a1ceeb1de63d9",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 64871
+      },
+      {
+        "index": 2,
+        "step": "key ok",
+        "status": "pass",
+        "us": 23118
+      },
+      {
+        "index": 3,
+        "step": "screen one",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "55f282b40bd6a52345146750bfbe54ca1ea45cbb85ddd89483565ac0b2792811",
+          "actual": "55f282b40bd6a52345146750bfbe54ca1ea45cbb85ddd89483565ac0b2792811",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 66139
+      },
+      {
+        "index": 4,
+        "step": "key ok",
+        "status": "pass",
+        "us": 12682
+      },
+      {
+        "index": 5,
+        "step": "screen two",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "0f45740f5a47689eb2c1f67f94cd0b5dcaa5a1a18efe68907e701f7357efcbc8",
+          "actual": "0f45740f5a47689eb2c1f67f94cd0b5dcaa5a1a18efe68907e701f7357efcbc8",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 58791
+      },
+      {
+        "index": 6,
+        "step": "key ok",
+        "status": "pass",
+        "us": 15300
+      },
+      {
+        "index": 7,
+        "step": "screen three",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "7c7e912161f1a52005c1fa30491cc55d5719446826e6689b2a1f167e87d739af",
+          "actual": "7c7e912161f1a52005c1fa30491cc55d5719446826e6689b2a1f167e87d739af",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 64821
+      },
+      {
+        "index": 8,
+        "step": "key back",
+        "status": "pass",
+        "us": 21248
+      },
+      {
+        "index": 9,
+        "step": "exited",
+        "status": "pass",
+        "us": 93068
+      }
+    ],
+    "events": [],
+    "cleanup": "idle",
+    "mutation": "none"
+  },
+  {
+    "id": "1798743705016746418",
+    "fixture": "fixtures/regressions/navigation.json",
+    "fixture_sha256": "dd1bf46ad9b3f0a8c7f561fe552674506b60157aefa62ec3bfd7817989bb9550",
+    "sha256": "7109cddbbbf3064a4f4b317336aee4be37bdc7af7cd2951ebe172af470d43891",
+    "status": "pass",
+    "duration_us": 1977665,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 405671
+      },
+      {
+        "index": 1,
+        "step": "screen menu",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "e43bb71ea0cc63ff88e16ba125d5dc4f1e4cb699dd55c2b5ffcd2d075e40bd85",
+          "actual": "e43bb71ea0cc63ff88e16ba125d5dc4f1e4cb699dd55c2b5ffcd2d075e40bd85",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 63982
+      },
+      {
+        "index": 2,
+        "step": "key down",
+        "status": "pass",
+        "us": 20480
+      },
+      {
+        "index": 3,
+        "step": "screen focus",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "ef3294f35138c861a4c0a652a6b974a6eb86f7706587341e7956e770b9bb7220",
+          "actual": "ef3294f35138c861a4c0a652a6b974a6eb86f7706587341e7956e770b9bb7220",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 71632
+      },
+      {
+        "index": 4,
+        "step": "key ok",
+        "status": "pass",
+        "us": 11941
+      },
+      {
+        "index": 5,
+        "step": "screen diag",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "a66288051806583a8a0e23549a23f9055638f06eb7108258e32e094140d6632e",
+          "actual": "a66288051806583a8a0e23549a23f9055638f06eb7108258e32e094140d6632e",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 59456
+      },
+      {
+        "index": 6,
+        "step": "key up",
+        "status": "pass",
+        "us": 14480
+      },
+      {
+        "index": 7,
+        "step": "screen menu",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "e43bb71ea0cc63ff88e16ba125d5dc4f1e4cb699dd55c2b5ffcd2d075e40bd85",
+          "actual": "e43bb71ea0cc63ff88e16ba125d5dc4f1e4cb699dd55c2b5ffcd2d075e40bd85",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 60730
+      },
+      {
+        "index": 8,
+        "step": "key ok",
+        "status": "pass",
+        "us": 12310
+      },
+      {
+        "index": 9,
+        "step": "screen detail",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "94207794bae6f5e2ca4ddd8a68056e66f98043fffd705466e0e16f6201441173",
+          "actual": "94207794bae6f5e2ca4ddd8a68056e66f98043fffd705466e0e16f6201441173",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 60443
+      },
+      {
+        "index": 10,
+        "step": "key ok",
+        "status": "pass",
+        "us": 23108
+      },
+      {
+        "index": 11,
+        "step": "screen increment",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "eef1066f44739830a2535d88e78998cd9290b01610a6540b90bbbe70b5368cfa",
+          "actual": "eef1066f44739830a2535d88e78998cd9290b01610a6540b90bbbe70b5368cfa",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 57774
+      },
+      {
+        "index": 12,
+        "step": "key back",
+        "status": "pass",
+        "us": 11667
+      },
+      {
+        "index": 13,
+        "step": "screen menu",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "e43bb71ea0cc63ff88e16ba125d5dc4f1e4cb699dd55c2b5ffcd2d075e40bd85",
+          "actual": "e43bb71ea0cc63ff88e16ba125d5dc4f1e4cb699dd55c2b5ffcd2d075e40bd85",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 67631
+      },
+      {
+        "index": 14,
+        "step": "key back",
+        "status": "pass",
+        "us": 21330
+      },
+      {
+        "index": 15,
+        "step": "exited",
+        "status": "pass",
+        "us": 64054
+      }
+    ],
+    "events": [],
+    "cleanup": "idle",
+    "mutation": "none"
+  },
+  {
+    "id": "1798743706996094021",
+    "fixture": "fixtures/third-party/view.json",
+    "fixture_sha256": "260b383e9865377743c26cef45869de3d0031491b70e56649f18377f561db613",
+    "sha256": "01e10558a89b1428574a1c51b9e8b6e8e52f2acb84f0309b0d4a17328b6578a9",
+    "status": "pass",
+    "duration_us": 965809,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 108575
+      },
+      {
+        "index": 1,
+        "step": "screen top",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "53aba8a491f15b47ab25144376b33afb67f0aec67bc023589dd52e696b07cb11",
+          "actual": "53aba8a491f15b47ab25144376b33afb67f0aec67bc023589dd52e696b07cb11",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 33841
+      },
+      {
+        "index": 2,
+        "step": "short down",
+        "status": "pass",
+        "us": 19829
+      },
+      {
+        "index": 3,
+        "step": "screen scroll",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "a5e939a2d5312b094820bc142bbeb8114fd534a9ccd2a0ed27110e040bf494e2",
+          "actual": "a5e939a2d5312b094820bc142bbeb8114fd534a9ccd2a0ed27110e040bf494e2",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 19675
+      },
+      {
+        "index": 4,
+        "step": "short back",
+        "status": "pass",
+        "us": 13402
+      },
+      {
+        "index": 5,
+        "step": "exited",
+        "status": "pass",
+        "us": 67067
+      }
+    ],
+    "events": [],
+    "cleanup": "idle",
+    "mutation": "none"
+  },
+  {
+    "id": "1798743707963115374",
+    "fixture": "fixtures/third-party/gui.json",
+    "fixture_sha256": "cc21dbd6b2f9e97e9557ece1cb5d0fd4b18796f962d03d46b9bfa35554ffc608",
+    "sha256": "c9de59427754e41ffaca608db1cab92722df8456793c5660400debc4ec224afa",
+    "status": "pass",
+    "duration_us": 1959536,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 159709
+      },
+      {
+        "index": 1,
+        "step": "screen hello",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "3e11205908b43a1195634730da2d20ddd4521f4e95a7729ddda1144f2f2fee0e",
+          "actual": "3e11205908b43a1195634730da2d20ddd4521f4e95a7729ddda1144f2f2fee0e",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 46581
+      },
+      {
+        "index": 2,
+        "step": "exited",
+        "status": "pass",
+        "us": 1009202
+      }
+    ],
+    "events": [],
+    "cleanup": "idle",
+    "mutation": "none"
+  },
+  {
+    "id": "1798743709923935690",
+    "fixture": "examples/gpd-01/local.json",
+    "fixture_sha256": "7158644dbaf31b43e5bc2d7ff3ed9890f7358a118f1ba20636bfbebc9917b83a",
+    "sha256": "3a32ebc3fcb08da74c0a7e79d6b332527a265ab5a9c59ad700d9d32fb265103b",
+    "status": "pass",
+    "duration_us": 1797413,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch",
+        "status": "pass",
+        "us": 435154
+      },
+      {
+        "index": 1,
+        "step": "screen idle",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "b70645173a2937e3fc94618cc096f3f8e0ef210a3b5dc4f200931f02713eeed1",
+          "actual": "b70645173a2937e3fc94618cc096f3f8e0ef210a3b5dc4f200931f02713eeed1",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 67736
+      },
+      {
+        "index": 2,
+        "step": "key ok",
+        "status": "pass",
+        "us": 20396
+      },
+      {
+        "index": 3,
+        "step": "screen listening",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "812fe324050a2d69a7b9de180e48e6cb4e0cc82ebc6edbd8a0e4c4a71cc38c4b",
+          "actual": "812fe324050a2d69a7b9de180e48e6cb4e0cc82ebc6edbd8a0e4c4a71cc38c4b",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 71550
+      },
+      {
+        "index": 4,
+        "step": "key ok",
+        "status": "pass",
+        "us": 14552
+      },
+      {
+        "index": 5,
+        "step": "screen thinking",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "1b7f367b20f9928d25185317eab57f8990b5d116a0a502ccc5157dffc25ef693",
+          "actual": "1b7f367b20f9928d25185317eab57f8990b5d116a0a502ccc5157dffc25ef693",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 58382
+      },
+      {
+        "index": 6,
+        "step": "key ok",
+        "status": "pass",
+        "us": 19068
+      },
+      {
+        "index": 7,
+        "step": "screen response",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "4e2120a9ecf2c1af8008fb38bd226b2863bac5fa737b4ea61157cd25825ac112",
+          "actual": "4e2120a9ecf2c1af8008fb38bd226b2863bac5fa737b4ea61157cd25825ac112",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 58177
+      },
+      {
+        "index": 8,
+        "step": "key back",
+        "status": "pass",
+        "us": 13130
+      },
+      {
+        "index": 9,
+        "step": "screen idle",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "b70645173a2937e3fc94618cc096f3f8e0ef210a3b5dc4f200931f02713eeed1",
+          "actual": "b70645173a2937e3fc94618cc096f3f8e0ef210a3b5dc4f200931f02713eeed1",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 58634
+      },
+      {
+        "index": 10,
+        "step": "key back",
+        "status": "pass",
+        "us": 21364
+      },
+      {
+        "index": 11,
+        "step": "exited",
+        "status": "pass",
+        "us": 65126
+      }
+    ],
+    "events": [],
+    "cleanup": "idle",
+    "mutation": "none"
+  },
+  {
+    "id": "1798743711723316672",
+    "fixture": "examples/gpd-01/bridge.json",
+    "fixture_sha256": "86cb3fb172748ebb28bb0e2c7234234c6714ba2d336ab059cea684d0fba2affc",
+    "sha256": "3a32ebc3fcb08da74c0a7e79d6b332527a265ab5a9c59ad700d9d32fb265103b",
+    "status": "pass",
+    "duration_us": 2119382,
+    "steps": [
+      {
+        "index": 0,
+        "step": "launch bridge",
+        "status": "pass",
+        "us": 435495
+      },
+      {
+        "index": 1,
+        "step": "screen idle",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "b70645173a2937e3fc94618cc096f3f8e0ef210a3b5dc4f200931f02713eeed1",
+          "actual": "b70645173a2937e3fc94618cc096f3f8e0ef210a3b5dc4f200931f02713eeed1",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 64920
+      },
+      {
+        "index": 2,
+        "step": "send 1I",
+        "status": "pass",
+        "us": 15766
+      },
+      {
+        "index": 3,
+        "step": "screen online",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "9d1ae57adb2a29a3efbe6e8dfdfc85926afeac9c20ba1bf958f0d25b231a7fa4",
+          "actual": "9d1ae57adb2a29a3efbe6e8dfdfc85926afeac9c20ba1bf958f0d25b231a7fa4",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 62897
+      },
+      {
+        "index": 4,
+        "step": "key ok",
+        "status": "pass",
+        "us": 13412
+      },
+      {
+        "index": 5,
+        "step": "screen ask",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "59ec25b6f8b61080d82e98f0736d239889716c8f11d8d8505d90b2973ce99c1f",
+          "actual": "59ec25b6f8b61080d82e98f0736d239889716c8f11d8d8505d90b2973ce99c1f",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 61430
+      },
+      {
+        "index": 6,
+        "step": "event O",
+        "status": "pass",
+        "us": 7572
+      },
+      {
+        "index": 7,
+        "step": "send 1T",
+        "status": "pass",
+        "us": 5983
+      },
+      {
+        "index": 8,
+        "step": "screen wait",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "13235ae480f50699dcbe4783b2a54d63b9baf1f7ee87d41a0048477838769e8d",
+          "actual": "13235ae480f50699dcbe4783b2a54d63b9baf1f7ee87d41a0048477838769e8d",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 63727
+      },
+      {
+        "index": 9,
+        "step": "send 1R:Check bounds",
+        "status": "pass",
+        "us": 5518
+      },
+      {
+        "index": 10,
+        "step": "screen reply",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "52420bfd57715d1d191392abc93969e737b188d0f9124c198ab5ab79d09ea376",
+          "actual": "52420bfd57715d1d191392abc93969e737b188d0f9124c198ab5ab79d09ea376",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 60470
+      },
+      {
+        "index": 11,
+        "step": "key back",
+        "status": "pass",
+        "us": 13271
+      },
+      {
+        "index": 12,
+        "step": "screen ready",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "9d1ae57adb2a29a3efbe6e8dfdfc85926afeac9c20ba1bf958f0d25b231a7fa4",
+          "actual": "9d1ae57adb2a29a3efbe6e8dfdfc85926afeac9c20ba1bf958f0d25b231a7fa4",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 60757
+      },
+      {
+        "index": 13,
+        "step": "event B",
+        "status": "pass",
+        "us": 9280
+      },
+      {
+        "index": 14,
+        "step": "key left",
+        "status": "pass",
+        "us": 11943
+      },
+      {
+        "index": 15,
+        "step": "screen history",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "29ccb290e98392eb774925832963ce438cf370510f25605f9f8d6f2fed04250d",
+          "actual": "29ccb290e98392eb774925832963ce438cf370510f25605f9f8d6f2fed04250d",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 60134
+      },
+      {
+        "index": 16,
+        "step": "event L",
+        "status": "pass",
+        "us": 7579
+      },
+      {
+        "index": 17,
+        "step": "key right",
+        "status": "pass",
+        "us": 12325
+      },
+      {
+        "index": 18,
+        "step": "screen ready",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "9d1ae57adb2a29a3efbe6e8dfdfc85926afeac9c20ba1bf958f0d25b231a7fa4",
+          "actual": "9d1ae57adb2a29a3efbe6e8dfdfc85926afeac9c20ba1bf958f0d25b231a7fa4",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 60098
+      },
+      {
+        "index": 19,
+        "step": "event R",
+        "status": "pass",
+        "us": 8914
+      },
+      {
+        "index": 20,
+        "step": "send 1D",
+        "status": "pass",
+        "us": 4928
+      },
+      {
+        "index": 21,
+        "step": "screen idle",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "b70645173a2937e3fc94618cc096f3f8e0ef210a3b5dc4f200931f02713eeed1",
+          "actual": "b70645173a2937e3fc94618cc096f3f8e0ef210a3b5dc4f200931f02713eeed1",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 59894
+      },
+      {
+        "index": 22,
+        "step": "send 1I",
+        "status": "pass",
+        "us": 4230
+      },
+      {
+        "index": 23,
+        "step": "screen online",
+        "status": "pass",
+        "comparison": {
+          "changed": 0,
+          "bbox": null,
+          "expected": "9d1ae57adb2a29a3efbe6e8dfdfc85926afeac9c20ba1bf958f0d25b231a7fa4",
+          "actual": "9d1ae57adb2a29a3efbe6e8dfdfc85926afeac9c20ba1bf958f0d25b231a7fa4",
+          "difference": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+        },
+        "us": 59853
+      },
+      {
+        "index": 24,
+        "step": "key back",
+        "status": "pass",
+        "us": 27048
+      },
+      {
+        "index": 25,
+        "step": "exited",
+        "status": "pass",
+        "us": 65050
+      }
+    ],
+    "events": [
+      "O",
+      "B",
+      "L",
+      "R"
+    ],
+    "cleanup": "idle",
+    "mutation": "none"
+  }
+]

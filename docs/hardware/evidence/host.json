@@ -1,0 +1,130 @@
+[
+  {
+    "name": "control",
+    "expected": "pass",
+    "actual": "pass",
+    "correct": true,
+    "run": "1798743741302874698",
+    "us": 30155
+  },
+  {
+    "name": "navigation",
+    "expected": "pass",
+    "actual": "pass",
+    "correct": true,
+    "run": "1798743741332941049",
+    "us": 37112
+  },
+  {
+    "name": "duck",
+    "expected": "pass",
+    "actual": "pass",
+    "correct": true,
+    "run": "1798743741370358151",
+    "us": 42441
+  },
+  {
+    "name": "double",
+    "expected": "frame mismatch",
+    "actual": "frame mismatch at readiness deadline",
+    "correct": true,
+    "run": "1798743741412529929",
+    "us": 2551428
+  },
+  {
+    "name": "stuck",
+    "expected": "frame mismatch",
+    "actual": "missing screen transition: unchanged frame mismatch at readiness deadline",
+    "correct": true,
+    "run": "1798743743967044739",
+    "us": 2572076
+  },
+  {
+    "name": "shift",
+    "expected": "frame mismatch",
+    "actual": "frame mismatch at readiness deadline",
+    "correct": true,
+    "run": "1798743746538203180",
+    "us": 2571412
+  },
+  {
+    "name": "glyph",
+    "expected": "frame mismatch",
+    "actual": "frame mismatch at readiness deadline",
+    "correct": true,
+    "run": "1798743749109699141",
+    "us": 2559472
+  },
+  {
+    "name": "selection",
+    "expected": "frame mismatch",
+    "actual": "frame mismatch at readiness deadline",
+    "correct": true,
+    "run": "1798743751668513244",
+    "us": 2554358
+  },
+  {
+    "name": "back",
+    "expected": "exit timeout",
+    "actual": "exit timeout",
+    "correct": true,
+    "run": "1798743754228038063",
+    "us": 2568980
+  },
+  {
+    "name": "early",
+    "expected": "unexpected exit",
+    "actual": "unexpected exit",
+    "correct": true,
+    "run": "1798743756792845389",
+    "us": 64618
+  },
+  {
+    "name": "initial",
+    "expected": "frame mismatch",
+    "actual": "frame mismatch at readiness deadline",
+    "correct": true,
+    "run": "1798743756857717726",
+    "us": 2548815
+  },
+  {
+    "name": "missing",
+    "expected": "missing screen transition",
+    "actual": "missing screen transition",
+    "correct": true,
+    "run": "1798743759406743504",
+    "us": 2564699
+  },
+  {
+    "name": "truncated",
+    "expected": "invalid protocol",
+    "actual": "invalid protocol",
+    "correct": true,
+    "run": "1798743761976393547",
+    "us": 84787
+  },
+  {
+    "name": "invalid",
+    "expected": "manifest",
+    "actual": "Invalid FAP: manifest or API mismatch",
+    "correct": true,
+    "run": null,
+    "us": 146618
+  },
+  {
+    "name": "api",
+    "expected": "API mismatch",
+    "actual": "Invalid FAP: manifest or API mismatch",
+    "correct": true,
+    "run": null,
+    "us": 102864
+  },
+  {
+    "name": "import",
+    "expected": "SDK imports",
+    "actual": "Invalid FAP: SDK imports ['gui_bad_view_port']",
+    "correct": true,
+    "run": null,
+    "us": 137704
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "artifact": "../../target/fapper.fap",
+  "requires": [
+    "launch",
+    "screen",
+    "exit",
+    "input"
+  ],
+  "timeout_ms": 2500,
+  "steps": [
+    "launch",
+    "screen zero",
+    "key ok",
+    "screen one",
+    "key ok",
+    "screen two",
+    "key ok",
+    "screen three",
+    "key back",
+    "exited"
+  ]
+}

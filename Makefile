@@ -70,8 +70,10 @@ navigation:
 	cargo run --locked --features navigation --bin sim -- $(ARGS)
 
 viewport-comparison: sdk
+	@mkdir -p target/nav
 	cargo build --locked --release $(ARM) --features navigation --target-dir target/nav
 	python3 scripts/check_fap.py target/nav/thumbv7em-none-eabihf/release/counter $(SDK)
+	cp target/nav/thumbv7em-none-eabihf/release/counter target/nav.fap
 	cargo build --locked --release --target thumbv7em-none-eabihf --features scoped --bin scoped --target-dir target/comparison
 	python3 scripts/check_fap.py target/comparison/thumbv7em-none-eabihf/release/scoped $(SDK)
 
@@ -88,3 +90,49 @@ parity-demo:
 .PHONY: api73
 api73:
 	python3 scripts/api73/build.py
+
+.PHONY: duck model toolkit endurance
+duck: sdk
+	cargo build --locked --release --target thumbv7em-none-eabihf --features device,duck --bin gpd
+	cp target/thumbv7em-none-eabihf/release/gpd target/duck.fap
+	python3 scripts/check_fap.py target/duck.fap $(SDK) --json
+
+model:
+	cargo build --locked --bin model --features model
+
+endurance: hil fap
+	python3 scripts/endurance.py $(CYCLES)
+
+.PHONY: automatic-log
+automatic-log: sdk hil
+	cargo build --locked --release $(ARM) --features automatic-log --target-dir target/automatic
+	cp target/automatic/thumbv7em-none-eabihf/release/counter target/automatic.fap
+	python3 scripts/check_fap.py target/automatic.fap $(SDK)
+
+toolkit: model duck fap negative automatic-log
+	cargo test --locked --features model --lib
+	cargo clippy --locked --features model --bin model -- -D warnings
+	cargo clippy --locked --features duck --bin sim -- -D warnings
+	cargo clippy --locked --release --target thumbv7em-none-eabihf --features device,duck --bin gpd -- -D warnings
+	cargo clippy --locked --release $(ARM) --features negative -- -D warnings
+	python3 scripts/test_replay.py
+	python3 scripts/test_duck_hook.py
+	python3 scripts/replay.py --backend duck examples/gpd-01/local.json
+	python3 scripts/mutations.py
+
+.PHONY: negative
+negative: sdk
+	cargo build --locked --release $(ARM) --features negative --target-dir target/negative
+	cp target/negative/thumbv7em-none-eabihf/release/counter target/negative.fap
+	python3 scripts/check_fap.py target/negative.fap $(SDK)
+
+.PHONY: duck-sim
+duck-sim:
+	cargo run --locked --features duck --bin sim -- --duck $(ARGS)
+
+.PHONY: duck-hooks duck-hooks-demo
+duck-hooks: hil duck
+	python3 scripts/duck_hook.py listen --hardware
+
+duck-hooks-demo: model
+	python3 scripts/duck_hook.py listen

@@ -1,0 +1,83 @@
+[
+  {
+    "name": "double",
+    "expected": "frame mismatch",
+    "actual": "frame mismatch at readiness deadline",
+    "correct": true,
+    "run": "1798743498030369280",
+    "us": 4184845,
+    "idle": true
+  },
+  {
+    "name": "stuck",
+    "expected": "frame mismatch",
+    "actual": "frame mismatch at readiness deadline",
+    "correct": true,
+    "run": "1798743503781189330",
+    "us": 3900250,
+    "idle": true
+  },
+  {
+    "name": "shift",
+    "expected": "frame mismatch",
+    "actual": "frame mismatch at readiness deadline",
+    "correct": true,
+    "run": "1798743509242937722",
+    "us": 3794659,
+    "idle": true
+  },
+  {
+    "name": "glyph",
+    "expected": "frame mismatch",
+    "actual": "frame mismatch at readiness deadline",
+    "correct": true,
+    "run": "1798743514597590674",
+    "us": 3855308,
+    "idle": true
+  },
+  {
+    "name": "selection",
+    "expected": "frame mismatch",
+    "actual": "frame mismatch at readiness deadline",
+    "correct": true,
+    "run": "1798743520022007239",
+    "us": 3754545,
+    "idle": true
+  },
+  {
+    "name": "back",
+    "expected": "exit timeout",
+    "actual": "exit timeout",
+    "correct": true,
+    "run": "1798743525356311450",
+    "us": 4002532,
+    "idle": true
+  },
+  {
+    "name": "early",
+    "expected": "unexpected exit",
+    "actual": "unexpected exit",
+    "correct": true,
+    "run": "1798743530952045879",
+    "us": 1395591,
+    "idle": true
+  },
+  {
+    "name": "initial",
+    "expected": "frame mismatch",
+    "actual": "frame mismatch at readiness deadline",
+    "correct": true,
+    "run": "1798743532914272896",
+    "us": 3662108,
+    "idle": true
+  },
+  {
+    "name": "missing",
+    "expected": "missing screen transition",
+    "actual": "frame mismatch at readiness deadline",
+    "correct": false,
+    "run": "1798743538145813018",
+    "us": 3808189,
+    "idle": true
+  }
+]
